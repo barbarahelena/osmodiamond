@@ -1,0 +1,7 @@
+family	n_sequences	uniprot_release	date_fetched	query	description
+ectA	18	unknown	2026-05-14	gene:ectA AND reviewed:true AND taxonomy_id:2	L-2,4-diaminobutyric acid acetyltransferase; ectoine synthesis step 1
+ectB	17	unknown	2026-05-14	gene:ectB AND reviewed:true AND taxonomy_id:2	Diaminobutyric acid aminotransferase; ectoine synthesis step 2
+ectC	48	unknown	2026-05-14	gene:ectC AND reviewed:true AND taxonomy_id:2	Ectoine synthase; ectoine synthesis step 3
+betL	332	unknown	2026-05-14	gene:betL AND taxonomy_id:2	Glycine betaine transporter; compatible solute import (Firmicutes). Swiss-Prot contains only 1 reviewed entry; TrEMBL included for coverage.
+kdpA	217	unknown	2026-05-14	gene:kdpA AND reviewed:true AND taxonomy_id:2	K+-translocating ATPase subunit A; high-affinity K+ uptake
+nhaA	198	unknown	2026-05-14	gene:nhaA AND reviewed:true AND taxonomy_id:2	Na+/H+ antiporter A; Na+ extrusion under osmotic stress

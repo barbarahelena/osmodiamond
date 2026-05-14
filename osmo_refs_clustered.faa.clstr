@@ -1,0 +1,1270 @@
+>Cluster 0
+0	736aa, >nhaA|Q8YFI5|Brucella_melitensis_biotype_1_(strain_ATCC_23456_/_CCUG_17765_/_NCTC_10094_/_16M)... *
+1	736aa, >nhaA|Q2YMB3|Brucella_abortus_(strain_2308)... at 99.59%
+2	393aa, >nhaA|A5VNX4|Brucella_ovis_(strain_ATCC_25840_/_63/290_/_NCTC_10512)... at 98.73%
+3	393aa, >nhaA|B0CK83|Brucella_suis_(strain_ATCC_23445_/_NCTC_10510)... at 98.22%
+4	393aa, >nhaA|A9M8H1|Brucella_canis_(strain_ATCC_23365_/_NCTC_10854_/_RM-666)... at 98.73%
+5	393aa, >nhaA|Q8G2C7|Brucella_suis_biovar_1_(strain_1330)... at 98.73%
+>Cluster 1
+0	680aa, >betL|A0A3G6IT67|Corynebacterium_pseudopelargi... *
+>Cluster 2
+0	647aa, >betL|A0A1R4ECI9|Psychrobacter_pasteurii... *
+>Cluster 3
+0	644aa, >nhaA|Q2IE76|Anaeromyxobacter_dehalogenans_(strain_2CP-C)... *
+>Cluster 4
+0	641aa, >betL|A0A1X7AF91|Parendozoicomonas_haliclonae... *
+>Cluster 5
+0	637aa, >betL|A0A1R4GC65|Psychrobacter_piechaudii... *
+>Cluster 6
+0	630aa, >betL|A0A3G6J1Z0|Corynebacterium_gerontici... *
+>Cluster 7
+0	624aa, >betL|A0A240EGE6|Vibrio_thalassae... *
+>Cluster 8
+0	624aa, >nhaA|Q2Y8T1|Nitrosospira_multiformis_(strain_ATCC_25196_/_NCIMB_11849_/_C_71)... *
+>Cluster 9
+0	621aa, >betL|A0A3P5WGQ5|Arthrobacter_ulcerisalmonis... *
+>Cluster 10
+0	621aa, >nhaA|A4G6P0|Herminiimonas_arsenicoxydans... *
+>Cluster 11
+0	614aa, >betL|A0A1Y5TDA4|Roseovarius_litorisediminis... *
+>Cluster 12
+0	612aa, >betL|A0A238JU88|Octadecabacter_ascidiaceicola... *
+>Cluster 13
+0	611aa, >betL|A0A1X6YCY2|Roseovarius_gaetbuli... *
+>Cluster 14
+0	611aa, >betL|A0A1V0RII7|Roseovarius_mucosus... *
+>Cluster 15
+0	609aa, >betL|A0A1X7BTM8|Roseovarius_aestuarii... *
+>Cluster 16
+0	607aa, >betL|A0ABQ5REV8|Brachybacterium_conglomeratum... *
+>Cluster 17
+0	607aa, >betL|A0A1X6YD06|Roseovarius_albus... *
+>Cluster 18
+0	607aa, >betL|A0A1X7BU66|Roseovarius_aestuarii... *
+>Cluster 19
+0	606aa, >betL|A0A2R8C949|Falsiruegeria_mediterranea_M17... *
+1	606aa, >betL|A0A1Y5SLP1|Falsiruegeria_litorea_R37... at 95.21%
+>Cluster 20
+0	602aa, >kdpA|Q62IJ6|Burkholderia_mallei_(strain_ATCC_23344)... *
+1	602aa, >kdpA|Q63VS3|Burkholderia_pseudomallei_(strain_K96243)... at 99.50%
+>Cluster 21
+0	602aa, >kdpA|Q7NXM7|Chromobacterium_violaceum_(strain_ATCC_12472_/_DSM_30191_/_JCM_1249_/_CCUG_213_/_NBRC_12614_/_NCIMB_9131_/_NCTC_9757_/_MK)... *
+>Cluster 22
+0	601aa, >betL|A0A2Z2P090|Granulosicoccus_antarcticus_IMCC3135... *
+>Cluster 23
+0	601aa, >kdpA|A4G5J9|Herminiimonas_arsenicoxydans... *
+>Cluster 24
+0	601aa, >kdpA|A1TJ24|Paracidovorax_citrulli_(strain_AAC00-1)... *
+>Cluster 25
+0	600aa, >kdpA|A6SZ16|Janthinobacterium_sp._(strain_Marseille)... *
+>Cluster 26
+0	599aa, >kdpA|A1VTC2|Polaromonas_naphthalenivorans_(strain_CJ2)... *
+>Cluster 27
+0	596aa, >kdpA|A4SZG9|Polynucleobacter_asymbioticus_(strain_DSM_18221_/_CIP_109841_/_QLW-P1DMWA-1)... *
+>Cluster 28
+0	595aa, >kdpA|Q605R1|Methylococcus_capsulatus_(strain_ATCC_33009_/_NCIMB_11132_/_Bath)... *
+>Cluster 29
+0	594aa, >kdpA|Q2KWC8|Bordetella_avium_(strain_197N)... *
+>Cluster 30
+0	594aa, >kdpA|Q7W536|Bordetella_parapertussis_(strain_12822_/_ATCC_BAA-587_/_NCTC_13253)... *
+1	594aa, >kdpA|Q7VVZ9|Bordetella_pertussis_(strain_Tohama_I_/_ATCC_BAA-589_/_NCTC_13251)... at 99.66%
+2	594aa, >kdpA|Q7WCL8|Bordetella_bronchiseptica_(strain_ATCC_BAA-588_/_NCTC_13252_/_RB50)... at 99.49%
+>Cluster 31
+0	594aa, >kdpA|B5EH80|Citrifermentans_bemidjiense_(strain_ATCC_BAA-1014_/_DSM_16622_/_JCM_12645_/_Bem)... *
+>Cluster 32
+0	592aa, >kdpA|Q74AB0|Geobacter_sulfurreducens_(strain_ATCC_51573_/_DSM_12127_/_PCA)... *
+>Cluster 33
+0	592aa, >kdpA|Q47H38|Dechloromonas_aromatica_(strain_RCB)... *
+>Cluster 34
+0	592aa, >kdpA|A5GAG2|Geotalea_uraniireducens_(strain_Rf4)... *
+>Cluster 35
+0	591aa, >kdpA|Q1IUD5|Koribacter_versatilis_(strain_Ellin345)... *
+>Cluster 36
+0	590aa, >betL|A0A0Q0U0C7|Corynebacterium_oculi... *
+>Cluster 37
+0	590aa, >kdpA|B2UH25|Ralstonia_pickettii_(strain_12J)... *
+1	590aa, >kdpA|Q8XU12|Ralstonia_nicotianae_(strain_ATCC_BAA-1114_/_GMI1000)... at 91.02%
+>Cluster 38
+0	590aa, >kdpA|C1FA47|Acidobacterium_capsulatum_(strain_ATCC_51196_/_DSM_11244_/_BCRC_80197_/_JCM_7670_/_NBRC_15755_/_NCIMB_13165_/_161)... *
+>Cluster 39
+0	587aa, >kdpA|Q0RF16|Frankia_alni_(strain_DSM_45986_/_CECT_9034_/_ACN14a)... *
+>Cluster 40
+0	586aa, >kdpA|Q39SW6|Geobacter_metallireducens_(strain_ATCC_53774_/_DSM_7210_/_GS-15)... *
+>Cluster 41
+0	584aa, >betL|A0ABP7D4J5|Oceanisphaera_sediminis... *
+>Cluster 42
+0	583aa, >kdpA|B8J1E9|Desulfovibrio_desulfuricans_(strain_ATCC_27774_/_DSM_6949_/_MB)... *
+>Cluster 43
+0	582aa, >kdpA|C4XKM8|Solidesulfovibrio_magneticus_(strain_ATCC_700980_/_DSM_13731_/_RS-1)... *
+>Cluster 44
+0	581aa, >kdpA|B0JJ94|Microcystis_aeruginosa_(strain_NIES-843_/_IAM_M-2473)... *
+>Cluster 45
+0	580aa, >kdpA|A9F773|Sorangium_cellulosum_(strain_So_ce56)... *
+>Cluster 46
+0	579aa, >kdpA|B2TMJ1|Clostridium_botulinum_(strain_Eklund_17B_/_Type_B)... *
+1	579aa, >kdpA|B2V2P2|Clostridium_botulinum_(strain_Alaska_E43_/_Type_E3)... at 98.10%
+>Cluster 47
+0	579aa, >kdpA|A9AXU9|Herpetosiphon_aurantiacus_(strain_ATCC_23779_/_DSM_785_/_114-95)... *
+>Cluster 48
+0	578aa, >kdpA|Q0TRT4|Clostridium_perfringens_(strain_ATCC_13124_/_DSM_756_/_JCM_1290_/_NCIMB_6125_/_NCTC_8237_/_Type_A)... *
+>Cluster 49
+0	578aa, >kdpA|Q2IPD5|Anaeromyxobacter_dehalogenans_(strain_2CP-C)... *
+>Cluster 50
+0	577aa, >betL|A0A1C3JPK3|Marinomonas_gallaica... *
+>Cluster 51
+0	576aa, >kdpA|A2SIS3|Methylibium_petroleiphilum_(strain_ATCC_BAA-1232_/_LMG_22953_/_PM1)... *
+>Cluster 52
+0	576aa, >kdpA|B4U8E3|Hydrogenobaculum_sp._(strain_Y04AAS1)... *
+>Cluster 53
+0	575aa, >betL|A0A1A9GK44|Nocardioides_dokdonensis_FR1436... *
+>Cluster 54
+0	575aa, >kdpA|Q7NN41|Gloeobacter_violaceus_(strain_ATCC_29082_/_PCC_7421)... *
+>Cluster 55
+0	575aa, >kdpA|C5CPD4|Variovorax_paradoxus_(strain_S110)... *
+>Cluster 56
+0	574aa, >kdpA|B3DWK0|Methylacidiphilum_infernorum_(isolate_V4)... *
+>Cluster 57
+0	573aa, >kdpA|A6H086|Flavobacterium_psychrophilum_(strain_ATCC_49511_/_DSM_21280_/_CIP_103535_/_JIP02/86)... *
+>Cluster 58
+0	573aa, >kdpA|A4IVV7|Francisella_tularensis_subsp._tularensis_(strain_WY96-3418)... *
+1	573aa, >kdpA|Q2A1A6|Francisella_tularensis_subsp._holarctica_(strain_LVS)... at 99.65%
+2	573aa, >kdpA|A0Q8L0|Francisella_tularensis_subsp._novicida_(strain_ATCC_15482_/_CCUG_33449_/_U112)... at 99.30%
+3	573aa, >kdpA|A7NER4|Francisella_tularensis_subsp._holarctica_(strain_FTNF002-00_/_FTA)... at 99.65%
+4	573aa, >kdpA|B2SEB4|Francisella_tularensis_subsp._mediasiatica_(strain_FSC147)... at 99.48%
+5	573aa, >kdpA|Q0BK20|Francisella_tularensis_subsp._holarctica_(strain_OSU18)... at 99.65%
+>Cluster 59
+0	573aa, >kdpA|B6IQY9|Rhodospirillum_centenum_(strain_ATCC_51521_/_SW)... *
+>Cluster 60
+0	573aa, >kdpA|A5FIF9|Flavobacterium_johnsoniae_(strain_ATCC_17061_/_DSM_2064_/_JCM_8514_/_BCRC_14874_/_CCUG_350202_/_NBRC_14942_/_NCIMB_11054_/_UW101)... *
+>Cluster 61
+0	572aa, >kdpA|B1MDL1|Mycobacteroides_abscessus_(strain_ATCC_19977_/_DSM_44196_/_CCUG_20993_/_CIP_104536_/_JCM_13569_/_NCTC_13031_/_TMC_1543_/_L948)... *
+>Cluster 62
+0	572aa, >kdpA|B0TWK0|Francisella_philomiragia_subsp._philomiragia_(strain_ATCC_25017_/_CCUG_19701_/_FSC_153_/_O#319-036)... *
+>Cluster 63
+0	571aa, >kdpA|P9WKF3|Mycobacterium_tuberculosis_(strain_ATCC_25618_/_H37Rv)... *
+1	571aa, >kdpA|P9WKF2|Mycobacterium_tuberculosis_(strain_CDC_1551_/_Oshkosh)... at 100.00%
+2	571aa, >kdpA|P65210|Mycobacterium_bovis_(strain_ATCC_BAA-935_/_AF2122/97)... at 100.00%
+3	571aa, >kdpA|A1KHG8|Mycobacterium_bovis_(strain_BCG_/_Pasteur_1173P2)... at 100.00%
+4	571aa, >kdpA|C1AM21|Mycobacterium_bovis_(strain_BCG_/_Tokyo_172_/_ATCC_35737_/_TMC_1019)... at 100.00%
+5	571aa, >kdpA|A5U173|Mycobacterium_tuberculosis_(strain_ATCC_25177_/_H37Ra)... at 100.00%
+>Cluster 64
+0	571aa, >kdpA|Q0SHD0|Rhodococcus_jostii_(strain_RHA1)... *
+1	561aa, >kdpA|C1AUJ4|Rhodococcus_opacus_(strain_B4)... at 98.40%
+>Cluster 65
+0	571aa, >kdpA|B1M7D7|Methylobacterium_radiotolerans_(strain_ATCC_27329_/_DSM_1819_/_JCM_2831_/_NBRC_15690_/_NCIMB_10815_/_0-1)... *
+>Cluster 66
+0	571aa, >kdpA|B7L1M9|Methylorubrum_extorquens_(strain_CM4_/_NCIMB_13688)... *
+1	571aa, >kdpA|A9VZA2|Methylorubrum_extorquens_(strain_PA1)... at 98.07%
+>Cluster 67
+0	571aa, >kdpA|B8I9I5|Methylobacterium_nodulans_(strain_LMG_21967_/_CNCM_I-2342_/_ORS_2060)... *
+>Cluster 68
+0	571aa, >kdpA|B1Z9Y2|Methylorubrum_populi_(strain_ATCC_BAA-705_/_NCIMB_13946_/_BJ001)... *
+>Cluster 69
+0	570aa, >betL|A0A5B9MJG6|Stieleria_maiorica... *
+>Cluster 70
+0	570aa, >kdpA|B8GVF8|Caulobacter_vibrioides_(strain_NA1000_/_CB15N)... *
+1	570aa, >kdpA|Q9A7X8|Caulobacter_vibrioides_(strain_ATCC_19089_/_CIP_103742_/_CB_15)... at 100.00%
+>Cluster 71
+0	569aa, >kdpA|A1V9G1|Nitratidesulfovibrio_vulgaris_(strain_DP4)... *
+1	569aa, >kdpA|Q725T6|Nitratidesulfovibrio_vulgaris_(strain_ATCC_29579_/_DSM_644_/_CCUG_34227_/_NCIMB_8303_/_VKM_B-1760_/_Hildenborough)... at 98.42%
+>Cluster 72
+0	569aa, >kdpA|Q92XI9|Rhizobium_meliloti_(strain_1021)... *
+>Cluster 73
+0	569aa, >kdpA|B0SYJ7|Caulobacter_sp._(strain_K31)... *
+>Cluster 74
+0	569aa, >kdpA|Q2RV89|Rhodospirillum_rubrum_(strain_ATCC_11170_/_ATH_1.1.1_/_DSM_467_/_LMG_4362_/_NCIMB_8255_/_S1)... *
+>Cluster 75
+0	569aa, >kdpA|A6LIU6|Parabacteroides_distasonis_(strain_ATCC_8503_/_DSM_20701_/_CIP_104284_/_JCM_5825_/_NCTC_11152)... *
+>Cluster 76
+0	569aa, >kdpA|B9K2I3|Allorhizobium_ampelinum_(strain_ATCC_BAA-846_/_DSM_112012_/_S4)... *
+>Cluster 77
+0	568aa, >betL|A0A0G3EEE1|Kiritimatiella_glycovorans... *
+>Cluster 78
+0	568aa, >kdpA|Q64YU9|Bacteroides_fragilis_(strain_YCH46)... *
+1	568aa, >kdpA|Q5LHU7|Bacteroides_fragilis_(strain_ATCC_25285_/_DSM_2151_/_CCUG_4856_/_JCM_11019_/_LMG_10263_/_NCTC_9343_/_Onslow_/_VPI_2553_/_EN-2)... at 100.00%
+2	568aa, >kdpA|Q8A519|Bacteroides_thetaiotaomicron_(strain_ATCC_29148_/_DSM_2079_/_JCM_5827_/_CCUG_10774_/_NCTC_10582_/_VPI-5482_/_E50)... at 92.08%
+>Cluster 79
+0	568aa, >kdpA|Q7N6W5|Photorhabdus_laumondii_subsp._laumondii_(strain_DSM_15139_/_CIP_105565_/_TT01)... *
+>Cluster 80
+0	568aa, >kdpA|Q9RZN7|Deinococcus_radiodurans_(strain_ATCC_13939_/_DSM_20539_/_JCM_16871_/_CCUG_27074_/_LMG_4051_/_NBRC_15346_/_NCIMB_9279_/_VKM_B-1422_/_R1)... *
+>Cluster 81
+0	568aa, >kdpA|Q02CX7|Solibacter_usitatus_(strain_Ellin6076)... *
+>Cluster 82
+0	568aa, >kdpA|A6L5D2|Phocaeicola_vulgatus_(strain_ATCC_8482_/_DSM_1447_/_JCM_5826_/_CCUG_4940_/_NBRC_14291_/_NCTC_11154)... *
+>Cluster 83
+0	568aa, >kdpA|A9C190|Delftia_acidovorans_(strain_DSM_14801_/_SPH-1)... *
+>Cluster 84
+0	568aa, >kdpA|B2IIP5|Beijerinckia_indica_subsp._indica_(strain_ATCC_9039_/_DSM_1715_/_NCIMB_8712)... *
+>Cluster 85
+0	568aa, >kdpA|Q0BVS2|Granulibacter_bethesdensis_(strain_ATCC_BAA-1260_/_CGDNIH1)... *
+>Cluster 86
+0	567aa, >kdpA|Q6N5H0|Rhodopseudomonas_palustris_(strain_ATCC_BAA-98_/_CGA009)... *
+>Cluster 87
+0	567aa, >kdpA|Q98GX5|Mesorhizobium_japonicum_(strain_LMG_29417_/_CECT_9101_/_MAFF_303099)... *
+>Cluster 88
+0	567aa, >kdpA|Q89FC2|Bradyrhizobium_diazoefficiens_(strain_JCM_10833_/_BCRC_13528_/_IAM_13628_/_NBRC_14792_/_USDA_110)... *
+>Cluster 89
+0	567aa, >kdpA|A6X5H8|Brucella_anthropi_(strain_ATCC_49188_/_DSM_6882_/_CCUG_24695_/_JCM_21032_/_LMG_3331_/_NBRC_15819_/_NCTC_12168_/_Alc_37)... *
+>Cluster 90
+0	567aa, >kdpA|B9JKQ7|Rhizobium_rhizogenes_(strain_K84_/_ATCC_BAA-868)... *
+>Cluster 91
+0	567aa, >kdpA|C1D7X0|Laribacter_hongkongensis_(strain_HLHK9)... *
+>Cluster 92
+0	567aa, >kdpA|Q8U9D8|Agrobacterium_fabrum_(strain_C58_/_ATCC_33970)... *
+>Cluster 93
+0	566aa, >kdpA|C4LDL6|Tolumonas_auensis_(strain_DSM_9187_/_NBRC_110442_/_TA_4)... *
+>Cluster 94
+0	565aa, >kdpA|C5BG86|Edwardsiella_ictaluri_(strain_93-146)... *
+>Cluster 95
+0	564aa, >kdpA|Q1I7N9|Pseudomonas_entomophila_(strain_L48)... *
+1	564aa, >kdpA|Q88FD7|Pseudomonas_putida_(strain_ATCC_47054_/_DSM_6125_/_CFBP_8728_/_NCIMB_11950_/_KT2440)... at 92.38%
+>Cluster 96
+0	564aa, >kdpA|P57683|Pseudomonas_aeruginosa_(strain_ATCC_15692_/_DSM_22644_/_CIP_104116_/_JCM_14847_/_LMG_12228_/_1C_/_PRS_101_/_PAO1)... *
+>Cluster 97
+0	564aa, >kdpA|Q883V6|Pseudomonas_syringae_pv._tomato_(strain_ATCC_BAA-871_/_DC3000)... *
+>Cluster 98
+0	564aa, >kdpA|C3K4Y3|Pseudomonas_fluorescens_(strain_SBW25)... *
+1	564aa, >kdpA|Q3K8Y4|Pseudomonas_fluorescens_(strain_Pf0-1)... at 93.26%
+>Cluster 99
+0	562aa, >kdpA|Q667S5|Yersinia_pseudotuberculosis_serotype_I_(strain_IP32953)... *
+1	562aa, >kdpA|A1JQY4|Yersinia_enterocolitica_serotype_O:8_/_biotype_1B_(strain_NCTC_13174_/_8081)... at 93.59%
+2	562aa, >kdpA|A4TL05|Yersinia_pestis_(strain_Pestoides_F)... at 99.64%
+3	562aa, >kdpA|B2KA77|Yersinia_pseudotuberculosis_serotype_IB_(strain_PB1/+)... at 99.64%
+4	562aa, >kdpA|B1JR97|Yersinia_pseudotuberculosis_serotype_O:3_(strain_YPIII)... at 100.00%
+5	562aa, >kdpA|A9R3X4|Yersinia_pestis_bv._Antiqua_(strain_Angola)... at 99.64%
+6	562aa, >kdpA|Q1C585|Yersinia_pestis_bv._Antiqua_(strain_Antiqua)... at 99.64%
+7	562aa, >kdpA|A7FFR1|Yersinia_pseudotuberculosis_serotype_O:1b_(strain_IP_31758)... at 99.47%
+8	562aa, >kdpA|Q8ZD96|Yersinia_pestis... at 99.64%
+9	562aa, >kdpA|Q1CKH1|Yersinia_pestis_bv._Antiqua_(strain_Nepal516)... at 99.64%
+>Cluster 100
+0	562aa, >kdpA|Q6D7I3|Pectobacterium_atrosepticum_(strain_SCRI_1043_/_ATCC_BAA-672)... *
+1	562aa, >kdpA|C6DCB6|Pectobacterium_carotovorum_subsp._carotovorum_(strain_PC1)... at 97.69%
+>Cluster 101
+0	562aa, >kdpA|A8GB62|Serratia_proteamaculans_(strain_568)... *
+>Cluster 102
+0	562aa, >kdpA|Q9XE11|Alicyclobacillus_acidocaldarius_subsp._acidocaldarius_(strain_ATCC_27009_/_DSM_446_/_BCRC_14685_/_JCM_5260_/_KCTC_1825_/_NBRC_15652_/_NCIMB_11725_/_NRRL_B-14509_/_104-IA)... *
+>Cluster 103
+0	561aa, >kdpA|Q9R6X2|Anabaena_sp._(strain_L31)... *
+1	561aa, >kdpA|Q8YPE8|Nostoc_sp._(strain_PCC_7120_/_SAG_25.82_/_UTEX_2576)... at 94.47%
+>Cluster 104
+0	561aa, >kdpA|A0AM17|Listeria_welshimeri_serovar_6b_(strain_ATCC_35897_/_DSM_20650_/_CCUG_15529_/_CIP_8149_/_NCTC_11857_/_SLCC_5334_/_V8)... *
+1	561aa, >kdpA|Q8Y3Z6|Listeria_monocytogenes_serovar_1/2a_(strain_ATCC_BAA-679_/_EGD-e)... at 96.26%
+2	561aa, >kdpA|Q927F9|Listeria_innocua_serovar_6a_(strain_ATCC_BAA-680_/_CLIP_11262)... at 96.61%
+3	561aa, >kdpA|B8DAW0|Listeria_monocytogenes_serotype_4a_(strain_HCC23)... at 96.26%
+4	561aa, >kdpA|C1KZN6|Listeria_monocytogenes_serotype_4b_(strain_CLIP80459)... at 95.54%
+5	561aa, >kdpA|Q71W89|Listeria_monocytogenes_serotype_4b_(strain_F2365)... at 95.72%
+>Cluster 105
+0	561aa, >kdpA|Q8R8I5|Caldanaerobacter_subterraneus_subsp._tengcongensis_(strain_DSM_15242_/_JCM_11007_/_NBRC_100824_/_MB4)... *
+>Cluster 106
+0	561aa, >kdpA|Q5YZH9|Nocardia_farcinica_(strain_IFM_10152)... *
+>Cluster 107
+0	561aa, >kdpA|B2VJK4|Erwinia_tasmaniensis_(strain_DSM_17950_/_CFBP_7177_/_CIP_109463_/_NCPPB_4357_/_Et1/99)... *
+>Cluster 108
+0	561aa, >kdpA|C1A1E9|Rhodococcus_erythropolis_(strain_PR4_/_NBRC_100887)... *
+>Cluster 109
+0	560aa, >betL|G0ACF1|Collimonas_fungivorans_(strain_Ter331)... *
+>Cluster 110
+0	115aa, >kdpA|P94456|Geobacillus_stearothermophilus... at 93.04%
+1	560aa, >kdpA|Q5KUV3|Geobacillus_kaustophilus_(strain_HTA426)... *
+>Cluster 111
+0	560aa, >kdpA|A7MQU8|Cronobacter_sakazakii_(strain_ATCC_BAA-894)... *
+>Cluster 112
+0	559aa, >betL|A0A0P1GY27|Tritonibacter_multivorans... *
+>Cluster 113
+0	559aa, >kdpA|B5BCA3|Salmonella_paratyphi_A_(strain_AKU_12601)... *
+1	559aa, >kdpA|Q5PCJ8|Salmonella_paratyphi_A_(strain_ATCC_9150_/_SARB42)... at 100.00%
+2	559aa, >kdpA|B5QWF0|Salmonella_enteritidis_PT4_(strain_P125109)... at 100.00%
+3	559aa, >kdpA|Q8ZQW1|Salmonella_typhimurium_(strain_LT2_/_SGSC1412_/_ATCC_700720)... at 99.46%
+4	559aa, >kdpA|B5R671|Salmonella_gallinarum_(strain_287/91_/_NCTC_13346)... at 100.00%
+5	559aa, >kdpA|A9MUD9|Salmonella_paratyphi_B_(strain_ATCC_BAA-1250_/_SPB7)... at 100.00%
+6	559aa, >kdpA|B5FNE1|Salmonella_dublin_(strain_CT_02021853)... at 99.82%
+7	559aa, >kdpA|A9MK88|Salmonella_arizonae_(strain_ATCC_BAA-731_/_CDC346-86_/_RSK2980)... at 97.67%
+8	559aa, >kdpA|Q8Z8E4|Salmonella_typhi... at 99.82%
+9	559aa, >kdpA|B4SZB2|Salmonella_newport_(strain_SL254)... at 99.46%
+10	559aa, >kdpA|B4TBA7|Salmonella_heidelberg_(strain_SL476)... at 99.82%
+11	559aa, >kdpA|B5EZE4|Salmonella_agona_(strain_SL483)... at 100.00%
+12	559aa, >kdpA|B4TQ23|Salmonella_schwarzengrund_(strain_CVM19633)... at 99.82%
+13	559aa, >kdpA|C0PWC8|Salmonella_paratyphi_C_(strain_RKS4594)... at 100.00%
+14	559aa, >kdpA|Q57RM9|Salmonella_choleraesuis_(strain_SC-B67)... at 99.82%
+>Cluster 114
+0	559aa, >kdpA|B5XZE8|Klebsiella_variicola_(strain_342)... *
+1	559aa, >kdpA|A6T6D9|Klebsiella_pneumoniae_subsp._pneumoniae_(strain_ATCC_700721_/_MGH_78578)... at 98.39%
+>Cluster 115
+0	559aa, >kdpA|A8AJB7|Citrobacter_koseri_(strain_ATCC_BAA-895_/_CDC_4225-83_/_SGSC4696)... *
+>Cluster 116
+0	559aa, >kdpA|B7JY03|Rippkaea_orientalis_(strain_PCC_8801_/_RF-1)... *
+>Cluster 117
+0	559aa, >kdpA|A4W861|Enterobacter_sp._(strain_638)... *
+>Cluster 118
+0	558aa, >kdpA|P0A057|Staphylococcus_aureus_(strain_N315)... *
+1	558aa, >kdpA|Q5HK63|Staphylococcus_epidermidis_(strain_ATCC_35984_/_DSM_28319_/_BCRC_17069_/_CCUG_31568_/_BM_3577_/_RP62A)... at 100.00%
+2	307aa, >kdpA|P0A058|Staphylococcus_aureus... at 100.00%
+3	558aa, >kdpA|Q4LAI3|Staphylococcus_haemolyticus_(strain_JCSC1435)... at 98.92%
+4	558aa, >kdpA|P0A056|Staphylococcus_aureus_(strain_Mu50_/_ATCC_700699)... at 100.00%
+5	558aa, >kdpA|Q6GKN4|Staphylococcus_aureus_(strain_MRSA252)... at 100.00%
+>Cluster 119
+0	558aa, >kdpA|B0RCI3|Clavibacter_sepedonicus... *
+1	558aa, >kdpA|A5CUP8|Clavibacter_michiganensis_subsp._michiganensis_(strain_NCPPB_382)... at 94.27%
+>Cluster 120
+0	558aa, >kdpA|P73866|Synechocystis_sp._(strain_ATCC_27184_/_PCC_6803_/_Kazusa)... *
+>Cluster 121
+0	558aa, >kdpA|Q6G7N2|Staphylococcus_aureus_(strain_MSSA476)... *
+1	558aa, >kdpA|Q8NVI1|Staphylococcus_aureus_(strain_MW2)... at 100.00%
+2	558aa, >kdpA|Q2YUH6|Staphylococcus_aureus_(strain_bovine_RF122_/_ET3-1)... at 99.10%
+3	558aa, >kdpA|Q5HEC3|Staphylococcus_aureus_(strain_COL)... at 99.64%
+4	558aa, >kdpA|A8Z4Y0|Staphylococcus_aureus_(strain_USA300_/_TCH1516)... at 99.64%
+5	558aa, >kdpA|Q2FF48|Staphylococcus_aureus_(strain_USA300)... at 99.64%
+6	558aa, >kdpA|A6QIS2|Staphylococcus_aureus_(strain_Newman)... at 99.64%
+7	558aa, >kdpA|Q2FWH9|Staphylococcus_aureus_(strain_NCTC_8325_/_PS_47)... at 99.64%
+>Cluster 122
+0	557aa, >betL|A0A385EYQ9|Acinetobacter_baumannii_WM99c... *
+>Cluster 123
+0	557aa, >betL|A0A2R8AC32|Pontivivens_insulae... *
+>Cluster 124
+0	557aa, >betL|A0A1R4B287|Vibrio_palustris... *
+>Cluster 125
+0	557aa, >kdpA|P03959|Escherichia_coli_(strain_K12)... *
+1	557aa, >kdpA|Q8FJV3|Escherichia_coli_O6:H1_(strain_CFT073_/_ATCC_700928_/_UPEC)... at 97.85%
+2	557aa, >kdpA|B7M5L4|Escherichia_coli_O8_(strain_IAI1)... at 98.38%
+3	557aa, >kdpA|Q1REL9|Escherichia_coli_(strain_UTI89_/_UPEC)... at 97.85%
+4	557aa, >kdpA|Q3Z4A5|Shigella_sonnei_(strain_Ss046)... at 98.38%
+5	557aa, >kdpA|A7ZJ81|Escherichia_coli_O139:H28_(strain_E24377A_/_ETEC)... at 98.38%
+6	557aa, >kdpA|B1X6M9|Escherichia_coli_(strain_K12_/_DH10B)... at 100.00%
+7	557aa, >kdpA|B2TTJ6|Shigella_boydii_serotype_18_(strain_CDC_3083-94_/_BS512)... at 98.03%
+8	557aa, >kdpA|B6HYQ6|Escherichia_coli_(strain_SE11)... at 99.28%
+9	557aa, >kdpA|B7LAA5|Escherichia_coli_(strain_55989_/_EAEC)... at 98.38%
+10	557aa, >kdpA|B7MFW3|Escherichia_coli_O45:K1_(strain_S88_/_ExPEC)... at 97.85%
+11	557aa, >kdpA|Q83S83|Shigella_flexneri... at 98.03%
+12	557aa, >kdpA|A7ZXV9|Escherichia_coli_O9:H4_(strain_HS)... at 99.82%
+13	557aa, >kdpA|B1LLE2|Escherichia_coli_(strain_SMS-3-5_/_SECEC)... at 98.56%
+14	557aa, >kdpA|B5YQP0|Escherichia_coli_O157:H7_(strain_EC4115_/_EHEC)... at 98.56%
+15	557aa, >kdpA|B7LKR6|Escherichia_fergusonii_(strain_ATCC_35469_/_DSM_13698_/_CCUG_18766_/_IAM_14443_/_JCM_21226_/_LMG_7866_/_NBRC_102419_/_NCTC_12128_/_CDC_0568-73)... at 97.67%
+16	557aa, >kdpA|B7N9U1|Escherichia_coli_O17:K52:H18_(strain_UMN026_/_ExPEC)... at 98.56%
+17	557aa, >kdpA|B7UKX7|Escherichia_coli_O127:H6_(strain_E2348/69_/_EPEC)... at 97.67%
+18	557aa, >kdpA|Q324K9|Shigella_boydii_serotype_4_(strain_Sb227)... at 98.38%
+19	557aa, >kdpA|B7MPK1|Escherichia_coli_O81_(strain_ED1a)... at 97.67%
+20	557aa, >kdpA|B7NMQ1|Escherichia_coli_O7:K1_(strain_IAI39_/_ExPEC)... at 98.03%
+21	557aa, >kdpA|C4ZWH4|Escherichia_coli_(strain_K12_/_MC4100_/_BW2952)... at 100.00%
+22	557aa, >kdpA|Q0TJY8|Escherichia_coli_O6:K15:H31_(strain_536_/_UPEC)... at 97.85%
+23	557aa, >kdpA|B1IY31|Escherichia_coli_(strain_ATCC_8739_/_DSM_1576_/_NBRC_3972_/_NCIMB_8545_/_WDCM_00012_/_Crooks)... at 99.82%
+24	557aa, >kdpA|Q8X9F8|Escherichia_coli_O157:H7... at 98.56%
+>Cluster 126
+0	557aa, >kdpA|O32327|Clostridium_acetobutylicum_(strain_ATCC_824_/_DSM_792_/_JCM_1419_/_IAM_19013_/_LMG_5710_/_NBRC_13948_/_NRRL_B-527_/_VKM_B-1787_/_2291_/_W)... *
+>Cluster 127
+0	557aa, >kdpA|A6W6R5|Kineococcus_radiotolerans_(strain_ATCC_BAA-149_/_DSM_14245_/_SRS30216)... *
+>Cluster 128
+0	557aa, >kdpA|Q72TM7|Leptospira_interrogans_serogroup_Icterohaemorrhagiae_serovar_copenhageni_(strain_Fiocruz_L1-130)... *
+1	557aa, >kdpA|Q8F1M1|Leptospira_interrogans_serogroup_Icterohaemorrhagiae_serovar_Lai_(strain_56601)... at 99.64%
+>Cluster 129
+0	556aa, >kdpA|Q2W612|Paramagnetospirillum_magneticum_(strain_ATCC_700264_/_AMB-1)... *
+>Cluster 130
+0	556aa, >kdpA|Q6ABJ2|Cutibacterium_acnes_(strain_DSM_16379_/_KPA171202)... *
+>Cluster 131
+0	556aa, >kdpA|A1TED2|Mycolicibacterium_vanbaalenii_(strain_DSM_7251_/_JCM_13017_/_BCRC_16820_/_KCTC_9966_/_NRRL_B-24157_/_PYR-1)... *
+>Cluster 132
+0	556aa, >kdpA|A0QBY3|Mycobacterium_avium_(strain_104)... *
+1	556aa, >kdpA|Q741T7|Mycolicibacterium_paratuberculosis_(strain_ATCC_BAA-968_/_K-10)... at 99.28%
+>Cluster 133
+0	556aa, >kdpA|A1UKX6|Mycobacterium_sp._(strain_KMS)... *
+1	556aa, >kdpA|A3Q5E2|Mycobacterium_sp._(strain_JLS)... at 99.46%
+2	556aa, >kdpA|Q1B453|Mycobacterium_sp._(strain_MCS)... at 100.00%
+>Cluster 134
+0	556aa, >kdpA|A0R395|Mycolicibacterium_smegmatis_(strain_ATCC_700084_/_mc(2)155)... *
+>Cluster 135
+0	555aa, >kdpA|Q63FR1|Bacillus_cereus_(strain_ZK_/_E33L)... *
+1	555aa, >kdpA|A9VFM0|Bacillus_mycoides_(strain_KBAB4)... at 98.38%
+2	555aa, >kdpA|B7II08|Bacillus_cereus_(strain_G9842)... at 98.38%
+3	555aa, >kdpA|B7JRB7|Bacillus_cereus_(strain_AH820)... at 96.94%
+4	555aa, >kdpA|C1EYJ9|Bacillus_cereus_(strain_03BB102)... at 98.74%
+5	555aa, >kdpA|A0RA12|Bacillus_thuringiensis_(strain_Al_Hakam)... at 99.28%
+6	555aa, >kdpA|B9J529|Bacillus_cereus_(strain_Q1)... at 99.28%
+7	555aa, >kdpA|Q6HN79|Bacillus_thuringiensis_subsp._konkukian_(strain_97-27)... at 96.58%
+8	555aa, >kdpA|Q81HQ1|Bacillus_cereus_(strain_ATCC_14579_/_DSM_31_/_CCUG_7414_/_JCM_2152_/_NBRC_15305_/_NCIMB_9373_/_NCTC_2599_/_NRRL_B-3711)... at 98.38%
+9	555aa, >kdpA|C3LFA0|Bacillus_anthracis_(strain_CDC_684_/_NRRL_3495)... at 99.46%
+10	555aa, >kdpA|C3P0L9|Bacillus_anthracis_(strain_A0248)... at 99.46%
+11	555aa, >kdpA|B7HDF8|Bacillus_cereus_(strain_B4264)... at 98.38%
+12	555aa, >kdpA|B7HWG0|Bacillus_cereus_(strain_AH187)... at 98.92%
+13	555aa, >kdpA|Q73DA4|Bacillus_cereus_(strain_ATCC_10987_/_NRS_248)... at 97.84%
+14	555aa, >kdpA|Q81UW7|Bacillus_anthracis... at 99.46%
+>Cluster 136
+0	554aa, >kdpA|B1W3K2|Streptomyces_griseus_subsp._griseus_(strain_JCM_4626_/_CBS_651.72_/_NBRC_13350_/_KCC_S-0626_/_ISP_5235)... *
+>Cluster 137
+0	554aa, >kdpA|Q82PI3|Streptomyces_avermitilis_(strain_ATCC_31267_/_DSM_46492_/_JCM_5070_/_NBRC_14893_/_NCIMB_12804_/_NRRL_8165_/_MA-4680)... *
+>Cluster 138
+0	554aa, >kdpA|Q9X900|Streptomyces_coelicolor_(strain_ATCC_BAA-471_/_A3(2)_/_M145)... *
+>Cluster 139
+0	553aa, >betL|A0A1V4I8E7|Alkalithermobacter_paradoxus... *
+>Cluster 140
+0	552aa, >betL|A0A1F2PMG3|Acetobacterium_wieringae... *
+>Cluster 141
+0	551aa, >betL|A0A0P1IQP5|Cognatishimia_activa... *
+>Cluster 142
+0	550aa, >betL|U2ENY5|Salinisphaera_shabanensis_E1L3A... *
+>Cluster 143
+0	549aa, >betL|A0A4P6Q8K8|Streptomonospora_litoralis... *
+>Cluster 144
+0	549aa, >betL|A0A6N3HSG1|Eubacterium_limosum... *
+>Cluster 145
+0	549aa, >betL|A0A1X7A9J1|Roseivivax_jejudonensis... *
+>Cluster 146
+0	548aa, >betL|A0A1X6Z8R6|Roseivivax_jejudonensis... *
+>Cluster 147
+0	546aa, >betL|A0A150HKA8|Acinetobacter_venetianus... *
+1	546aa, >betL|A0A150HQY1|Acinetobacter_venetianus... at 99.45%
+>Cluster 148
+0	546aa, >betL|A0A6N3EUY1|Staphylococcus_simulans... *
+>Cluster 149
+0	546aa, >betL|A0A6N3GQL9|Eubacterium_limosum... *
+>Cluster 150
+0	545aa, >betL|A0A1R4EIH7|Psychrobacter_pasteurii... *
+1	545aa, >betL|A0A1R4GXB2|Psychrobacter_piechaudii... at 98.90%
+>Cluster 151
+0	542aa, >betL|A0A0X8HGV5|Halomonas_chromatireducens... *
+>Cluster 152
+0	542aa, >betL|A0A1R4EEB8|Psychrobacter_pasteurii... *
+>Cluster 153
+0	541aa, >betL|A0A6S6ZDL7|Achromobacter_deleyi... *
+>Cluster 154
+0	541aa, >betL|A0A916IW72|Cupriavidus_yeoncheonensis... *
+1	534aa, >betL|A0ABN7Q9A4|Cupriavidus_numazuensis... at 95.51%
+>Cluster 155
+0	541aa, >betL|A0A024P615|Halobacillus_karajensis... *
+>Cluster 156
+0	539aa, >betL|A0A6N3DQC8|Eubacterium_limosum... *
+>Cluster 157
+0	538aa, >betL|A0A517DYX1|Sporomusa_termitida... *
+>Cluster 158
+0	537aa, >betL|A0A6N2VJ64|Enterocloster_bolteae... *
+>Cluster 159
+0	537aa, >betL|A0A5E4X5E0|Pandoraea_anhela... *
+>Cluster 160
+0	536aa, >betL|A0A0T5PFD1|Roseovarius_indicus... *
+>Cluster 161
+0	535aa, >betL|A0A1C3JDC6|Vibrio_celticus... *
+1	535aa, >betL|A0A1C3IUX1|Vibrio_atlanticus... at 97.76%
+2	535aa, >betL|A0AA34TT41|Vibrio_syngnathi... at 98.13%
+>Cluster 162
+0	535aa, >betL|A0A1C3JG07|Vibrio_celticus... *
+1	535aa, >betL|A0A1C3IHT1|Vibrio_atlanticus... at 97.38%
+>Cluster 163
+0	534aa, >betL|A0A6S7DWF7|Achromobacter_piechaudii... *
+1	534aa, >betL|A0ABM8KW91|Achromobacter_piechaudii... at 99.81%
+>Cluster 164
+0	534aa, >betL|A0A240EMH3|Vibrio_thalassae... *
+>Cluster 165
+0	533aa, >betL|A0A1V4SFS3|Ruminiclostridium_hungatei... *
+>Cluster 166
+0	533aa, >betL|B0NGY3|Clostridium_scindens_(strain_ATCC_35704_/_DSM_5676_/_VPI_13733_/_19)... *
+>Cluster 167
+0	533aa, >betL|A0A564SQP2|Dorea_longicatena... *
+>Cluster 168
+0	533aa, >betL|A0A0P1EXX7|Ruegeria_atlantica... *
+>Cluster 169
+0	533aa, >betL|A0A1X6YXF6|Ruegeria_meonggei... *
+>Cluster 170
+0	533aa, >betL|A0A1R4B6W3|Vibrio_palustris... *
+>Cluster 171
+0	533aa, >betL|A0A1X7BS82|Roseovarius_aestuarii... *
+>Cluster 172
+0	533aa, >betL|A0A240EPR5|Vibrio_thalassae... *
+>Cluster 173
+0	533aa, >betL|A0A1X7A1X5|Roseovarius_albus... *
+>Cluster 174
+0	533aa, >betL|A0A1W6TXE7|Vibrio_alginolyticus... *
+>Cluster 175
+0	532aa, >betL|A0A5B9P5J0|Mariniblastus_fucicola... *
+>Cluster 176
+0	532aa, >betL|A0A1C3JJV8|Vibrio_celticus... *
+>Cluster 177
+0	532aa, >betL|A0A1B2F5J9|Pseudomonas_putida... *
+>Cluster 178
+0	532aa, >betL|A0A1Y6IN34|Vibrio_mangrovi... *
+>Cluster 179
+0	531aa, >betL|A0A0P1GQ89|Thalassovita_mediterranea... *
+>Cluster 180
+0	531aa, >betL|A0A6N3DXP7|Eubacterium_limosum... *
+>Cluster 181
+0	530aa, >betL|A0A140L7C8|Thermotalea_metallivorans... *
+>Cluster 182
+0	530aa, >betL|A0ABZ0UBB7|Blautia_producta... *
+1	530aa, >betL|A0A4P6M0L0|Blautia_producta... at 99.62%
+>Cluster 183
+0	529aa, >betL|A0A5K1HXZ7|Halomonas_lysinitropha... *
+>Cluster 184
+0	529aa, >betL|A0A0N7M022|Tritonibacter_multivorans... *
+>Cluster 185
+0	528aa, >betL|A0A238JTR5|Ruegeria_arenilitoris... *
+>Cluster 186
+0	528aa, >betL|A0A1C3J0Q7|Vibrio_atlanticus... *
+1	528aa, >betL|A0A1C3J9F9|Vibrio_celticus... at 96.78%
+2	528aa, >betL|A0AA34TS95|Vibrio_syngnathi... at 99.62%
+>Cluster 187
+0	528aa, >betL|A0A1N6M901|Vibrio_spartinae... *
+>Cluster 188
+0	527aa, >betL|C0QEC8|Desulforapulum_autotrophicum_(strain_ATCC_43914_/_DSM_3382_/_VKM_B-1955_/_HRM2)... *
+>Cluster 189
+0	527aa, >betL|A0A0P1F7B4|Shimia_marina... *
+>Cluster 190
+0	527aa, >betL|A0ABM9UGQ1|Thalassovita_autumnalis... *
+1	527aa, >betL|A0A0P1FYL8|Thalassovita_autumnalis... at 99.81%
+>Cluster 191
+0	526aa, >betL|A0A024P649|Halobacillus_karajensis... *
+>Cluster 192
+0	526aa, >betL|A0A3M2RGU1|Marinobacter_litoralis... *
+>Cluster 193
+0	526aa, >betL|A0A1Y5SK23|Falsiruegeria_litorea_R37... *
+>Cluster 194
+0	525aa, >betL|A0A0A1MSV1|Oceanobacillus_oncorhynchi... *
+>Cluster 195
+0	524aa, >betL|A0A1T4T1A9|Photobacterium_toruni... *
+1	524aa, >betL|A0A1T5I0Q4|Photobacterium_piscicola... at 95.80%
+2	524aa, >betL|A0A1Y6M546|Photobacterium_malacitanum... at 94.66%
+3	524aa, >betL|A0A1Y6KWX3|Photobacterium_aquimaris... at 95.04%
+4	524aa, >betL|A0A1Y6MA11|Photobacterium_andalusiense... at 94.27%
+>Cluster 196
+0	524aa, >betL|A0A1R4LIV0|Vibrio_ruber_(strain_DSM_16370_/_JCM_11486_/_BCRC_17186_/_CECT_7878_/_LMG_23124_/_VR1)... *
+1	524aa, >betL|A0A1Y6IRA0|Vibrio_mangrovi... at 94.08%
+2	524aa, >betL|A0A1N6M322|Vibrio_spartinae... at 95.80%
+>Cluster 197
+0	524aa, >betL|A0A1Y0E9X4|Yoonia_vestfoldensis... *
+>Cluster 198
+0	524aa, >betL|A0A1Y6MI61|Photobacterium_andalusiense... *
+>Cluster 199
+0	523aa, >betL|A0ABP9WR63|Microbulbifer_aestuariivivens... *
+>Cluster 200
+0	523aa, >betL|A0A240EMK0|Vibrio_thalassae... *
+>Cluster 201
+0	522aa, >betL|A0A1Y5YW90|Bacillus_pacificus... *
+1	522aa, >betL|A0A9X8S704|Bacillus_paranthracis... at 97.70%
+2	522aa, >betL|A0A6B3L0V1|Bacillus_mobilis... at 95.02%
+3	522aa, >betL|A0AAX3HYC5|Bacillus_thuringiensis_subsp._israelensis... at 93.49%
+4	522aa, >betL|A0A5M9GZQ8|Bacillus_paranthracis... at 97.13%
+5	522aa, >betL|A0AAP7W5K4|Bacillus_mycoides... at 95.02%
+>Cluster 202
+0	521aa, >betL|A0A806U5F5|Priestia_megaterium_Q3... *
+>Cluster 203
+0	520aa, >betL|A0ABN0WSM3|Bacillus_carboniphilus... *
+>Cluster 204
+0	519aa, >betL|A0A1X9MGC4|Halalkalibacter_krulwichiae... *
+>Cluster 205
+0	519aa, >betL|A0A238L643|Pelagimonas_varians... *
+1	519aa, >betL|A0A1L9NRR5|Planktotalea_frisia... at 92.87%
+>Cluster 206
+0	519aa, >betL|A0A2R8CK56|Kushneria_phyllosphaerae... *
+>Cluster 207
+0	519aa, >betL|A0A1W6K4J6|Marinobacter_salarius... *
+>Cluster 208
+0	519aa, >betL|A0A3M2RGQ7|Marinobacter_litoralis... *
+>Cluster 209
+0	519aa, >betL|A0A564U3D1|[Ruminococcus]_torques... *
+>Cluster 210
+0	518aa, >betL|A0A078LX39|Metalysinibacillus_saudimassiliensis... *
+>Cluster 211
+0	518aa, >betL|A0A1Y6MJM8|Photobacterium_andalusiense... *
+1	518aa, >betL|A0A1Y6L4K6|Photobacterium_aquimaris... at 99.61%
+>Cluster 212
+0	516aa, >betL|A0A6N2ZRB9|[Ruminococcus]_torques... *
+>Cluster 213
+0	516aa, >betL|A0A024Q7W1|Virgibacillus_massiliensis... *
+1	516aa, >betL|W9BCW8|Oceanobacillus_picturae... at 90.89%
+>Cluster 214
+0	516aa, >betL|A0A1B2F6E5|Pseudomonas_putida... *
+>Cluster 215
+0	515aa, >betL|A0A2R8AS95|Aliiroseovarius_pelagivivens... *
+1	514aa, >betL|A0A0P1GNQ8|Thalassovita_mediterranea... at 91.05%
+>Cluster 216
+0	515aa, >betL|W9AM06|Oceanobacillus_picturae... *
+>Cluster 217
+0	515aa, >betL|A0A564HGM2|Klebsiella_huaxiensis... *
+>Cluster 218
+0	514aa, >betL|A0A917G8G1|Lysinibacillus_alkalisoli... *
+>Cluster 219
+0	514aa, >betL|A0ABQ3C0P9|Cognatilysobacter_xinjiangensis... *
+>Cluster 220
+0	514aa, >betL|A0A4U8Q8Q0|Robinsoniella_peoriensis... *
+>Cluster 221
+0	514aa, >betL|A0A1R4B5S2|Vibrio_palustris... *
+>Cluster 222
+0	514aa, >betL|A0A024P8Q8|Halobacillus_karajensis... *
+>Cluster 223
+0	512aa, >betL|A0A0A1MQF0|Oceanobacillus_oncorhynchi... *
+>Cluster 224
+0	511aa, >betL|A0A1N6M3R0|Vibrio_spartinae... *
+>Cluster 225
+0	509aa, >betL|A0A1W6D5A7|Latilactobacillus_sakei... *
+>Cluster 226
+0	508aa, >betL|A0A919WH85|Robertmurraya_siralis... *
+>Cluster 227
+0	508aa, >betL|A0ABQ1ZRN9|Saccharibacillus_endophyticus... *
+>Cluster 228
+0	507aa, >betL|Q9X4A5|Listeria_monocytogenes... *
+1	208aa, >betL|A1YUQ5|Listeria_monocytogenes... at 99.52%
+2	216aa, >betL|B8X218|Listeria_monocytogenes... at 100.00%
+3	178aa, >betL|C0LXG5|Listeria_monocytogenes... at 98.88%
+4	178aa, >betL|C0LXG7|Listeria_monocytogenes... at 97.19%
+5	195aa, >betL|Q83TC4|Listeria_monocytogenes... at 98.97%
+6	184aa, >betL|Q83US1|Listeria_monocytogenes... at 100.00%
+7	194aa, >betL|Q843M5|Listeria_monocytogenes... at 94.33%
+8	195aa, >betL|Q843M6|Listeria_monocytogenes... at 97.44%
+9	176aa, >betL|Q843N2|Listeria_monocytogenes... at 99.43%
+10	176aa, >betL|Q843P3|Listeria_monocytogenes... at 100.00%
+11	187aa, >betL|Q843Q3|Listeria_monocytogenes... at 98.93%
+12	187aa, >betL|Q843R8|Listeria_monocytogenes... at 98.93%
+13	212aa, >betL|Q843T1|Listeria_monocytogenes... at 99.06%
+14	191aa, >betL|Q843U1|Listeria_monocytogenes... at 100.00%
+15	196aa, >betL|Q843V0|Listeria_monocytogenes... at 100.00%
+16	190aa, >betL|Q843W6|Listeria_monocytogenes... at 98.95%
+17	191aa, >betL|Q843X0|Listeria_monocytogenes... at 98.95%
+18	133aa, >betL|Q843X4|Listeria_monocytogenes... at 99.25%
+19	208aa, >betL|A1YUQ7|Listeria_monocytogenes... at 100.00%
+20	178aa, >betL|C0LXF6|Listeria_innocua... at 91.01%
+21	178aa, >betL|C0LXI7|Listeria_monocytogenes... at 98.31%
+22	216aa, >betL|Q3Y6R2|Listeria_seeligeri... at 97.22%
+23	216aa, >betL|Q3Y6R3|Listeria_seeligeri... at 97.22%
+24	214aa, >betL|Q5UEQ2|Listeria_welshimeri... at 98.13%
+25	181aa, >betL|Q83TR1|Listeria_monocytogenes... at 99.45%
+26	193aa, >betL|Q83U64|Listeria_monocytogenes... at 100.00%
+27	172aa, >betL|Q83UH1|Listeria_monocytogenes... at 100.00%
+28	177aa, >betL|Q83UX9|Listeria_monocytogenes... at 100.00%
+29	194aa, >betL|Q83UY5|Listeria_monocytogenes... at 98.97%
+30	205aa, >betL|Q843M7|Listeria_monocytogenes... at 97.56%
+31	207aa, >betL|Q843M9|Listeria_monocytogenes... at 94.20%
+32	183aa, >betL|Q843N1|Listeria_monocytogenes... at 99.45%
+33	179aa, >betL|Q843N5|Listeria_monocytogenes... at 98.88%
+34	166aa, >betL|Q843P1|Listeria_monocytogenes... at 100.00%
+35	194aa, >betL|Q843P2|Listeria_monocytogenes... at 98.97%
+36	144aa, >betL|Q843P8|Listeria_monocytogenes... at 98.61%
+37	174aa, >betL|Q843P9|Listeria_monocytogenes... at 99.43%
+38	195aa, >betL|Q843Q4|Listeria_monocytogenes... at 98.46%
+39	190aa, >betL|Q843Q6|Listeria_monocytogenes... at 98.95%
+40	182aa, >betL|Q843R9|Listeria_monocytogenes... at 98.90%
+41	195aa, >betL|Q843S9|Listeria_monocytogenes... at 98.97%
+42	198aa, >betL|Q843T4|Listeria_monocytogenes... at 98.99%
+43	216aa, >betL|Q843U4|Listeria_monocytogenes... at 99.07%
+44	165aa, >betL|Q843U7|Listeria_monocytogenes... at 100.00%
+45	212aa, >betL|Q843U9|Listeria_monocytogenes... at 99.06%
+46	196aa, >betL|Q843V1|Listeria_monocytogenes... at 98.98%
+47	185aa, >betL|Q843V7|Listeria_monocytogenes... at 100.00%
+48	198aa, >betL|Q843W1|Listeria_monocytogenes... at 98.99%
+49	191aa, >betL|Q843X3|Listeria_monocytogenes... at 100.00%
+50	507aa, >betL|Q929S7|Listeria_innocua_serovar_6a_(strain_ATCC_BAA-680_/_CLIP_11262)... at 91.91%
+51	218aa, >betL|A1XYX1|Listeria_monocytogenes... at 99.54%
+52	219aa, >betL|A5YRR5|Listeria_monocytogenes... at 100.00%
+53	178aa, >betL|C0LXE1|Listeria_innocua... at 91.01%
+54	178aa, >betL|C0LXF7|Listeria_innocua... at 98.31%
+55	178aa, >betL|C0LXG9|Listeria_monocytogenes... at 98.31%
+56	216aa, >betL|Q3Y6R8|Listeria_seeligeri... at 96.30%
+57	179aa, >betL|Q83TH5|Listeria_monocytogenes... at 100.00%
+58	197aa, >betL|Q83TV0|Listeria_monocytogenes... at 100.00%
+59	199aa, >betL|Q83TV6|Listeria_monocytogenes... at 100.00%
+60	206aa, >betL|Q83UA9|Listeria_monocytogenes... at 100.00%
+61	196aa, >betL|Q83UD9|Listeria_monocytogenes... at 100.00%
+62	180aa, >betL|Q83UG3|Listeria_monocytogenes... at 100.00%
+63	208aa, >betL|Q83UI6|Listeria_monocytogenes... at 99.52%
+64	191aa, >betL|Q83UV3|Listeria_monocytogenes... at 99.48%
+65	178aa, >betL|Q843N4|Listeria_monocytogenes... at 98.88%
+66	176aa, >betL|Q843N7|Listeria_monocytogenes... at 99.43%
+67	192aa, >betL|Q843N8|Listeria_monocytogenes... at 99.48%
+68	156aa, >betL|Q843N9|Listeria_monocytogenes... at 99.36%
+69	184aa, >betL|Q843Q9|Listeria_monocytogenes... at 99.46%
+70	179aa, >betL|Q843R7|Listeria_monocytogenes... at 98.88%
+71	206aa, >betL|Q843S4|Listeria_monocytogenes... at 99.51%
+72	192aa, >betL|Q843S7|Listeria_monocytogenes... at 100.00%
+73	207aa, >betL|Q843S8|Listeria_monocytogenes... at 100.00%
+74	200aa, >betL|Q843T0|Listeria_monocytogenes... at 100.00%
+75	174aa, >betL|Q843T7|Listeria_monocytogenes... at 99.43%
+76	185aa, >betL|Q843T9|Listeria_monocytogenes... at 98.92%
+77	191aa, >betL|Q843U0|Listeria_monocytogenes... at 98.95%
+78	165aa, >betL|Q843U6|Listeria_monocytogenes... at 99.39%
+79	194aa, >betL|Q843U8|Listeria_monocytogenes... at 100.00%
+80	199aa, >betL|Q843V2|Listeria_monocytogenes... at 98.99%
+81	172aa, >betL|Q843V5|Listeria_monocytogenes... at 98.84%
+82	200aa, >betL|Q843V8|Listeria_monocytogenes... at 100.00%
+83	185aa, >betL|Q843W5|Listeria_monocytogenes... at 99.46%
+84	507aa, >betL|Q7AP57|Listeria_monocytogenes_serovar_1/2a_(strain_ATCC_BAA-679_/_EGD-e)... at 100.00%
+85	210aa, >betL|Q83TB2|Listeria_monocytogenes... at 99.52%
+86	193aa, >betL|Q83UC7|Listeria_monocytogenes... at 98.96%
+87	175aa, >betL|Q843N3|Listeria_monocytogenes... at 99.43%
+88	182aa, >betL|Q843N6|Listeria_monocytogenes... at 98.90%
+89	182aa, >betL|Q843P0|Listeria_monocytogenes... at 98.90%
+90	172aa, >betL|Q843P4|Listeria_monocytogenes... at 99.42%
+91	190aa, >betL|Q843P6|Listeria_monocytogenes... at 99.47%
+92	176aa, >betL|Q843Q0|Listeria_monocytogenes... at 100.00%
+93	178aa, >betL|Q843Q2|Listeria_monocytogenes... at 99.44%
+94	182aa, >betL|Q843Q7|Listeria_monocytogenes... at 100.00%
+95	190aa, >betL|Q843Q8|Listeria_monocytogenes... at 98.42%
+96	185aa, >betL|Q843R0|Listeria_monocytogenes... at 99.46%
+97	193aa, >betL|Q843R2|Listeria_monocytogenes... at 98.96%
+98	180aa, >betL|Q843R3|Listeria_monocytogenes... at 99.44%
+99	189aa, >betL|Q843R4|Listeria_monocytogenes... at 97.88%
+100	206aa, >betL|Q843T2|Listeria_monocytogenes... at 99.51%
+101	186aa, >betL|Q843T3|Listeria_monocytogenes... at 98.92%
+102	195aa, >betL|Q843T6|Listeria_monocytogenes... at 100.00%
+103	198aa, >betL|Q843T8|Listeria_monocytogenes... at 99.49%
+104	203aa, >betL|Q843U2|Listeria_monocytogenes... at 100.00%
+105	209aa, >betL|Q843U3|Listeria_monocytogenes... at 99.04%
+106	206aa, >betL|Q843U5|Listeria_monocytogenes... at 99.03%
+107	213aa, >betL|Q843V4|Listeria_monocytogenes... at 100.00%
+108	187aa, >betL|Q843W0|Listeria_monocytogenes... at 99.47%
+109	196aa, >betL|Q843W4|Listeria_monocytogenes... at 99.49%
+110	211aa, >betL|Q843W8|Listeria_monocytogenes... at 100.00%
+111	202aa, >betL|Q843W9|Listeria_monocytogenes... at 99.50%
+112	194aa, >betL|Q843X1|Listeria_monocytogenes... at 99.48%
+113	218aa, >betL|A1XYX2|Listeria_monocytogenes... at 99.08%
+114	208aa, >betL|A1YUS0|Listeria_monocytogenes... at 99.04%
+115	178aa, >betL|C0LXD3|Listeria_innocua... at 91.57%
+116	178aa, >betL|C0LXH2|Listeria_monocytogenes... at 100.00%
+117	208aa, >betL|Q83TE5|Listeria_monocytogenes... at 100.00%
+118	177aa, >betL|Q83TI5|Listeria_monocytogenes... at 99.44%
+119	182aa, >betL|Q83TK3|Listeria_monocytogenes... at 99.45%
+120	208aa, >betL|Q83UG2|Listeria_monocytogenes... at 99.04%
+121	169aa, >betL|Q843M8|Listeria_monocytogenes... at 97.63%
+122	204aa, >betL|Q843N0|Listeria_monocytogenes... at 99.02%
+123	168aa, >betL|Q843P5|Listeria_monocytogenes... at 100.00%
+124	182aa, >betL|Q843P7|Listeria_monocytogenes... at 100.00%
+125	179aa, >betL|Q843Q1|Listeria_monocytogenes... at 99.44%
+126	176aa, >betL|Q843Q5|Listeria_monocytogenes... at 99.43%
+127	170aa, >betL|Q843R1|Listeria_monocytogenes... at 100.00%
+128	188aa, >betL|Q843R5|Listeria_monocytogenes... at 98.94%
+129	193aa, >betL|Q843R6|Listeria_monocytogenes... at 97.93%
+130	157aa, >betL|Q843S0|Listeria_monocytogenes... at 98.73%
+131	191aa, >betL|Q843S1|Listeria_monocytogenes... at 99.48%
+132	208aa, >betL|Q843S2|Listeria_monocytogenes... at 100.00%
+133	206aa, >betL|Q843S3|Listeria_monocytogenes... at 99.03%
+134	193aa, >betL|Q843S5|Listeria_monocytogenes... at 98.96%
+135	195aa, >betL|Q843S6|Listeria_monocytogenes... at 100.00%
+136	204aa, >betL|Q843T5|Listeria_monocytogenes... at 100.00%
+137	196aa, >betL|Q843V3|Listeria_monocytogenes... at 99.49%
+138	198aa, >betL|Q843V6|Listeria_monocytogenes... at 99.49%
+139	194aa, >betL|Q843V9|Listeria_monocytogenes... at 98.97%
+140	184aa, >betL|Q843W2|Listeria_monocytogenes... at 98.91%
+141	194aa, >betL|Q843W3|Listeria_monocytogenes... at 100.00%
+142	207aa, >betL|Q843W7|Listeria_monocytogenes... at 100.00%
+143	199aa, >betL|Q843X2|Listeria_monocytogenes... at 98.99%
+144	507aa, >betL|A0A3Q0NG93|Listeria_monocytogenes_serotype_1/2a_(strain_EGD_/_Mackaness)... at 100.00%
+145	507aa, >betL|A0ABU2IFI0|Listeria_swaminathanii... at 97.24%
+146	507aa, >betL|A0ABU2INL5|Listeria_cossartiae_subsp._cayugensis... at 96.45%
+147	507aa, >betL|A0A0E0UXX3|Listeria_monocytogenes_serotype_4a_(strain_M7)... at 98.03%
+148	507aa, >betL|G2ZDJ1|Listeria_ivanovii_(strain_ATCC_BAA-678_/_PAM_55)... at 93.29%
+149	507aa, >betL|A0A402X483|Listeria_monocytogenes... at 100.00%
+150	507aa, >betL|A0A459MUR0|Listeria_monocytogenes... at 98.82%
+151	507aa, >betL|A0A0B8QZJ7|Listeria_monocytogenes... at 98.22%
+>Cluster 229
+0	507aa, >betL|A0A916S6Q2|Ornithinibacillus_halotolerans... *
+>Cluster 230
+0	506aa, >betL|A0A6N2RDC9|Blautia_hansenii... *
+>Cluster 231
+0	506aa, >betL|A0A128FJB4|Grimontia_marina... *
+>Cluster 232
+0	506aa, >betL|A0A212L4E0|uncultured_Desulfovibrio_sp... *
+>Cluster 233
+0	506aa, >betL|A0A411X4N1|Pseudoduganella_albidiflava... *
+>Cluster 234
+0	503aa, >betL|A0ABN8F5A2|Neolewinella_maritima... *
+>Cluster 235
+0	502aa, >betL|A0ABQ4K4V0|Siminovitchia_fordii... *
+>Cluster 236
+0	502aa, >betL|A0A429X563|Siminovitchia_terrae... *
+>Cluster 237
+0	501aa, >betL|A0A837ADZ9|Apilactobacillus_kunkeei_EFB6... *
+>Cluster 238
+0	498aa, >betL|A0ABQ2DT97|Virgibacillus_kapii... *
+1	498aa, >betL|A0A024QGB5|Virgibacillus_massiliensis... at 99.80%
+>Cluster 239
+0	496aa, >betL|A0A917UZ80|Lentibacillus_kapialis... *
+>Cluster 240
+0	496aa, >betL|A0A098EPE2|Planococcus_massiliensis... *
+>Cluster 241
+0	493aa, >betL|Q6VUB6|Marinococcus_halophilus... *
+>Cluster 242
+0	490aa, >betL|A0A9W5TZ91|Lentibacillus_populi... *
+>Cluster 243
+0	490aa, >betL|A0ABN1GAA8|Virgibacillus_siamensis... *
+>Cluster 244
+0	488aa, >betL|A0A1F2PJQ5|Acetobacterium_wieringae... *
+>Cluster 245
+0	487aa, >betL|A0A1F2PDB2|Acetobacterium_wieringae... *
+>Cluster 246
+0	480aa, >betL|A0A7V8FFS1|Stenotrophomonas_maltophilia... *
+>Cluster 247
+0	480aa, >nhaA|Q93F90|Streptomyces_antibioticus... *
+>Cluster 248
+0	472aa, >nhaA|Q8G5R2|Bifidobacterium_longum_(strain_NCC_2705)... *
+>Cluster 249
+0	472aa, >nhaA|A0LLE6|Syntrophobacter_fumaroxidans_(strain_DSM_10017_/_MPOB)... *
+>Cluster 250
+0	468aa, >nhaA|A9IMX7|Bordetella_petrii_(strain_ATCC_BAA-461_/_DSM_12804_/_CCUG_43448_/_CIP_107267_/_Se-1111R)... *
+>Cluster 251
+0	468aa, >nhaA|Q0K437|Cupriavidus_necator_(strain_ATCC_17699_/_DSM_428_/_KCTC_22496_/_NCIMB_10442_/_H16_/_Stanier_337)... *
+>Cluster 252
+0	466aa, >nhaA|Q82EL6|Streptomyces_avermitilis_(strain_ATCC_31267_/_DSM_46492_/_JCM_5070_/_NBRC_14893_/_NCIMB_12804_/_NRRL_8165_/_MA-4680)... *
+>Cluster 253
+0	464aa, >nhaA|A5EUT7|Dichelobacter_nodosus_(strain_VCS1703A)... *
+>Cluster 254
+0	462aa, >nhaA|Q2VPW7|Bifidobacterium_breve_(strain_NCIMB_8807_/_UCC2003)... *
+>Cluster 255
+0	461aa, >nhaA|A0JR38|Arthrobacter_sp._(strain_FB24)... *
+>Cluster 256
+0	460aa, >betL|A0A2Z2P1X3|Granulosicoccus_antarcticus_IMCC3135... *
+>Cluster 257
+0	458aa, >nhaA|Q6G0H9|Bartonella_quintana_(strain_Toulouse)... *
+>Cluster 258
+0	457aa, >nhaA|A7HH11|Anaeromyxobacter_sp._(strain_Fw109-5)... *
+>Cluster 259
+0	455aa, >nhaA|Q1IJ81|Koribacter_versatilis_(strain_Ellin345)... *
+>Cluster 260
+0	455aa, >nhaA|Q3SNN8|Nitrobacter_winogradskyi_(strain_ATCC_25391_/_DSM_10237_/_CIP_104748_/_NCIMB_11846_/_Nb-255)... *
+>Cluster 261
+0	454aa, >nhaA|A1A0Y8|Bifidobacterium_adolescentis_(strain_ATCC_15703_/_DSM_20083_/_NCTC_11814_/_E194a)... *
+>Cluster 262
+0	453aa, >nhaA|Q6G5K1|Bartonella_henselae_(strain_ATCC_49882_/_DSM_28221_/_CCUG_30454_/_Houston_1)... *
+1	453aa, >nhaA|A9IQG4|Bartonella_tribocorum_(strain_DSM_28219_/_CCUG_45778_/_CIP_105476_/_IBS_506)... at 92.49%
+>Cluster 263
+0	453aa, >nhaA|A6LAI2|Parabacteroides_distasonis_(strain_ATCC_8503_/_DSM_20701_/_CIP_104284_/_JCM_5825_/_NCTC_11152)... *
+>Cluster 264
+0	453aa, >nhaA|A6SWX0|Janthinobacterium_sp._(strain_Marseille)... *
+>Cluster 265
+0	452aa, >nhaA|Q7M922|Wolinella_succinogenes_(strain_ATCC_29543_/_DSM_1740_/_CCUG_13145_/_JCM_31913_/_LMG_7466_/_NCTC_11488_/_FDC_602W)... *
+>Cluster 266
+0	452aa, >nhaA|A1URT7|Bartonella_bacilliformis_(strain_ATCC_35685_/_KC583_/_Herrer_020/F12,63)... *
+>Cluster 267
+0	452aa, >nhaA|B2RLS8|Porphyromonas_gingivalis_(strain_ATCC_33277_/_DSM_20709_/_CIP_103683_/_JCM_12257_/_NCTC_11834_/_2561)... *
+1	452aa, >nhaA|Q7MTR7|Porphyromonas_gingivalis_(strain_ATCC_BAA-308_/_W83)... at 99.56%
+>Cluster 268
+0	450aa, >nhaA|Q30XM9|Oleidesulfovibrio_alaskensis_(strain_ATCC_BAA-1058_/_DSM_17464_/_G20)... *
+>Cluster 269
+0	449aa, >nhaA|A0M0N2|Christiangramia_forsetii_(strain_DSM_17595_/_CGMCC_1.15422_/_KT0803)... *
+>Cluster 270
+0	446aa, >nhaA|A6L743|Phocaeicola_vulgatus_(strain_ATCC_8482_/_DSM_1447_/_JCM_5826_/_CCUG_4940_/_NBRC_14291_/_NCTC_11154)... *
+>Cluster 271
+0	444aa, >nhaA|Q30PM3|Sulfurimonas_denitrificans_(strain_ATCC_33889_/_DSM_1251)... *
+>Cluster 272
+0	442aa, >nhaA|Q2J9U7|Frankia_casuarinae_(strain_DSM_45818_/_CECT_9043_/_HFP020203_/_CcI3)... *
+>Cluster 273
+0	440aa, >nhaA|Q7UTY3|Rhodopirellula_baltica_(strain_DSM_10527_/_NCIMB_13988_/_SH1)... *
+>Cluster 274
+0	439aa, >nhaA|A1R4H0|Paenarthrobacter_aurescens_(strain_TC1)... *
+>Cluster 275
+0	439aa, >nhaA|Q8AA31|Bacteroides_thetaiotaomicron_(strain_ATCC_29148_/_DSM_2079_/_JCM_5827_/_CCUG_10774_/_NCTC_10582_/_VPI-5482_/_E50)... *
+>Cluster 276
+0	438aa, >nhaA|B5Z9I3|Helicobacter_pylori_(strain_G27)... *
+1	438aa, >nhaA|Q9ZJ68|Helicobacter_pylori_(strain_J99_/_ATCC_700824)... at 97.95%
+2	438aa, >nhaA|B6JP50|Helicobacter_pylori_(strain_P12)... at 97.72%
+3	438aa, >nhaA|Q17YZ5|Helicobacter_acinonychis_(strain_Sheeba)... at 94.98%
+4	438aa, >nhaA|Q1CR54|Helicobacter_pylori_(strain_HPAG1)... at 98.40%
+5	438aa, >nhaA|O26076|Helicobacter_pylori_(strain_ATCC_700392_/_26695)... at 97.72%
+>Cluster 277
+0	437aa, >nhaA|Q5LC87|Bacteroides_fragilis_(strain_ATCC_25285_/_DSM_2151_/_CCUG_4856_/_JCM_11019_/_LMG_10263_/_NCTC_9343_/_Onslow_/_VPI_2553_/_EN-2)... *
+1	437aa, >nhaA|Q64T76|Bacteroides_fragilis_(strain_YCH46)... at 99.77%
+>Cluster 278
+0	437aa, >nhaA|Q92Y37|Rhizobium_meliloti_(strain_1021)... *
+>Cluster 279
+0	436aa, >ectB|Q5YW77|Nocardia_farcinica_(strain_IFM_10152)... *
+>Cluster 280
+0	436aa, >nhaA|A9WU27|Renibacterium_salmoninarum_(strain_ATCC_33209_/_DSM_20767_/_JCM_11484_/_NBRC_15589_/_NCIMB_2235)... *
+>Cluster 281
+0	436aa, >nhaA|B7J5J3|Acidithiobacillus_ferrooxidans_(strain_ATCC_23270_/_DSM_14882_/_CIP_104768_/_NCIMB_8455)... *
+>Cluster 282
+0	435aa, >ectB|Q7W979|Bordetella_parapertussis_(strain_12822_/_ATCC_BAA-587_/_NCTC_13253)... *
+1	435aa, >ectB|Q7WHI8|Bordetella_bronchiseptica_(strain_ATCC_BAA-588_/_NCTC_13252_/_RB50)... at 100.00%
+>Cluster 283
+0	431aa, >nhaA|A0QW18|Mycolicibacterium_smegmatis_(strain_ATCC_700084_/_mc(2)155)... *
+>Cluster 284
+0	427aa, >ectB|O06060|Marinococcus_halophilus... *
+>Cluster 285
+0	427aa, >ectB|Q9KED4|Halalkalibacterium_halodurans_(strain_ATCC_BAA-125_/_DSM_18197_/_FERM_7344_/_JCM_9153_/_C-125)... *
+>Cluster 286
+0	427aa, >ectB|Q7M9K2|Wolinella_succinogenes_(strain_ATCC_29543_/_DSM_1740_/_CCUG_13145_/_JCM_31913_/_LMG_7466_/_NCTC_11488_/_FDC_602W)... *
+>Cluster 287
+0	426aa, >ectB|Q9AP34|Sporosarcina_pasteurii... *
+>Cluster 288
+0	426aa, >ectB|Q5WL78|Shouchella_clausii_(strain_KSM-K16)... *
+>Cluster 289
+0	426aa, >ectB|Q8ESU8|Oceanobacillus_iheyensis_(strain_DSM_14371_/_CIP_107618_/_JCM_11309_/_KCTC_3954_/_HTE831)... *
+>Cluster 290
+0	424aa, >nhaA|Q1GVK1|Sphingopyxis_alaskensis_(strain_DSM_13593_/_LMG_18877_/_RB2256)... *
+>Cluster 291
+0	423aa, >ectB|Q9ZEU7|Chromohalobacter_israelensis_(strain_ATCC_BAA-138_/_DSM_3043_/_CIP_106854_/_NCIMB_13768_/_1H11)... *
+>Cluster 292
+0	423aa, >ectB|Q829L4|Streptomyces_avermitilis_(strain_ATCC_31267_/_DSM_46492_/_JCM_5070_/_NBRC_14893_/_NCIMB_12804_/_NRRL_8165_/_MA-4680)... *
+1	423aa, >ectB|Q93RW1|Streptomyces_coelicolor_(strain_ATCC_BAA-471_/_A3(2)_/_M145)... at 91.73%
+>Cluster 293
+0	421aa, >ectB|O52250|Halomonas_elongata_(strain_ATCC_33173_/_DSM_2581_/_NBRC_15536_/_NCIMB_2198_/_1H9)... *
+>Cluster 294
+0	421aa, >ectB|Q87NZ7|Vibrio_parahaemolyticus_serotype_O3:K6_(strain_RIMD_2210633)... *
+>Cluster 295
+0	420aa, >ectB|Q6QUY9|Streptomyces_anulatus... *
+>Cluster 296
+0	420aa, >nhaA|Q6AB77|Cutibacterium_acnes_(strain_DSM_16379_/_KPA171202)... *
+>Cluster 297
+0	420aa, >nhaA|Q28L40|Jannaschia_sp._(strain_CCS1)... *
+>Cluster 298
+0	416aa, >ectB|Q6PR32|Virgibacillus_pantothenticus... *
+>Cluster 299
+0	416aa, >nhaA|A1WCI8|Acidovorax_sp._(strain_JS42)... *
+>Cluster 300
+0	416aa, >nhaA|Q5Z2Z5|Nocardia_farcinica_(strain_IFM_10152)... *
+>Cluster 301
+0	414aa, >nhaA|Q47MI6|Thermobifida_fusca_(strain_YX)... *
+>Cluster 302
+0	413aa, >nhaA|Q9AAZ2|Caulobacter_vibrioides_(strain_ATCC_19089_/_CIP_103742_/_CB_15)... *
+>Cluster 303
+0	411aa, >ectB|Q9KLC2|Vibrio_cholerae_serotype_O1_(strain_ATCC_39315_/_El_Tor_Inaba_N16961)... *
+>Cluster 304
+0	409aa, >nhaA|A7ZBN0|Campylobacter_concisus_(strain_13826)... *
+>Cluster 305
+0	408aa, >nhaA|Q1QF31|Nitrobacter_hamburgensis_(strain_DSM_10229_/_NCIMB_13809_/_X14)... *
+>Cluster 306
+0	146aa, >nhaA|Q92FX2|Rickettsia_conorii_(strain_ATCC_VR-613_/_Malish_7)... at 91.78%
+1	266aa, >nhaA|A8GU51|Rickettsia_rickettsii_(strain_Sheila_Smith)... at 92.11%
+2	266aa, >nhaA|B0BVP1|Rickettsia_rickettsii_(strain_Iowa)... at 92.11%
+3	406aa, >nhaA|A8F302|Rickettsia_massiliae_(strain_Mtu5)... *
+4	286aa, >nhaA|Q4UJQ7|Rickettsia_felis_(strain_ATCC_VR-1525_/_URRWXCal2)... at 96.15%
+>Cluster 307
+0	403aa, >nhaA|Q0AM65|Maricaulis_maris_(strain_MCS10)... *
+>Cluster 308
+0	403aa, >nhaA|Q5FNE6|Gluconobacter_oxydans_(strain_621H)... *
+>Cluster 309
+0	400aa, >betL|A0A0P1E8E2|Ruegeria_atlantica... *
+1	400aa, >betL|A0A0P1II83|Ruegeria_denitrificans... at 96.75%
+2	400aa, >betL|A0A0P1F4R2|Ruegeria_atlantica... at 98.50%
+>Cluster 310
+0	400aa, >nhaA|Q4QNW1|Haemophilus_influenzae_(strain_86-028NP)... *
+1	400aa, >nhaA|A5UAR0|Haemophilus_influenzae_(strain_PittEE)... at 99.00%
+2	400aa, >nhaA|A5UG30|Haemophilus_influenzae_(strain_PittGG)... at 99.50%
+3	400aa, >nhaA|P44581|Haemophilus_influenzae_(strain_ATCC_51907_/_DSM_11121_/_KW20_/_Rd)... at 99.00%
+>Cluster 311
+0	400aa, >nhaA|Q1I836|Pseudomonas_entomophila_(strain_L48)... *
+>Cluster 312
+0	400aa, >nhaA|Q1Q8V3|Psychrobacter_cryohalolentis_(strain_ATCC_BAA-1226_/_DSM_17306_/_VKM_B-2378_/_K5)... *
+1	400aa, >nhaA|Q4FQM2|Psychrobacter_arcticus_(strain_DSM_17307_/_VKM_B-2377_/_273-4)... at 98.75%
+>Cluster 313
+0	400aa, >nhaA|A7GYJ7|Campylobacter_curvus_(strain_525.92)... *
+>Cluster 314
+0	399aa, >nhaA|A8FSC4|Shewanella_sediminis_(strain_HAW-EB3)... *
+>Cluster 315
+0	399aa, >nhaA|Q2RY62|Rhodospirillum_rubrum_(strain_ATCC_11170_/_ATH_1.1.1_/_DSM_467_/_LMG_4362_/_NCIMB_8255_/_S1)... *
+>Cluster 316
+0	399aa, >nhaA|A5WCD3|Psychrobacter_sp._(strain_PRwf-1)... *
+>Cluster 317
+0	398aa, >nhaA|Q7WQV8|Bordetella_bronchiseptica_(strain_ATCC_BAA-588_/_NCTC_13252_/_RB50)... *
+1	398aa, >nhaA|Q7W1Y0|Bordetella_parapertussis_(strain_12822_/_ATCC_BAA-587_/_NCTC_13253)... at 100.00%
+>Cluster 318
+0	398aa, >nhaA|Q2NVY9|Sodalis_glossinidius_(strain_morsitans)... *
+>Cluster 319
+0	398aa, >nhaA|Q6AQH5|Desulfotalea_psychrophila_(strain_LSv54_/_DSM_12343)... *
+>Cluster 320
+0	398aa, >nhaA|Q98C38|Mesorhizobium_japonicum_(strain_LMG_29417_/_CECT_9101_/_MAFF_303099)... *
+>Cluster 321
+0	398aa, >nhaA|C4LD18|Tolumonas_auensis_(strain_DSM_9187_/_NBRC_110442_/_TA_4)... *
+>Cluster 322
+0	393aa, >nhaA|Q6D0B9|Pectobacterium_atrosepticum_(strain_SCRI_1043_/_ATCC_BAA-672)... at 92.37%
+1	398aa, >nhaA|C6DF08|Pectobacterium_carotovorum_subsp._carotovorum_(strain_PC1)... *
+>Cluster 323
+0	397aa, >nhaA|B8F7T0|Glaesserella_parasuis_serovar_5_(strain_SH0165)... *
+>Cluster 324
+0	396aa, >nhaA|Q8D2Q7|Wigglesworthia_glossinidia_brevipalpis... *
+>Cluster 325
+0	396aa, >nhaA|A4SIW8|Aeromonas_salmonicida_(strain_A449)... *
+1	396aa, >nhaA|A0KG33|Aeromonas_hydrophila_subsp._hydrophila_(strain_ATCC_7966_/_DSM_30187_/_BCRC_13018_/_CCUG_14551_/_JCM_1027_/_KCTC_2358_/_NCIMB_9240_/_NCTC_8049)... at 94.19%
+>Cluster 326
+0	395aa, >nhaA|Q3KGX9|Pseudomonas_fluorescens_(strain_Pf0-1)... *
+1	395aa, >nhaA|Q4KH68|Pseudomonas_fluorescens_(strain_ATCC_BAA-477_/_NRRL_B-23932_/_Pf-5)... at 92.66%
+>Cluster 327
+0	395aa, >nhaA|Q0I3A2|Histophilus_somni_(strain_129Pt)... *
+>Cluster 328
+0	395aa, >nhaA|A9H2L4|Gluconacetobacter_diazotrophicus_(strain_ATCC_49037_/_DSM_5601_/_CCUG_37298_/_CIP_103539_/_LMG_7603_/_PAl5)... *
+>Cluster 329
+0	392aa, >nhaA|A1JJD7|Yersinia_enterocolitica_serotype_O:8_/_biotype_1B_(strain_NCTC_13174_/_8081)... at 91.84%
+1	394aa, >nhaA|Q66ES8|Yersinia_pseudotuberculosis_serotype_I_(strain_IP32953)... *
+2	394aa, >nhaA|A7FME1|Yersinia_pseudotuberculosis_serotype_O:1b_(strain_IP_31758)... at 99.49%
+3	394aa, >nhaA|B2K3M2|Yersinia_pseudotuberculosis_serotype_IB_(strain_PB1/+)... at 100.00%
+4	394aa, >nhaA|B1JL02|Yersinia_pseudotuberculosis_serotype_O:3_(strain_YPIII)... at 100.00%
+5	394aa, >nhaA|A9R013|Yersinia_pestis_bv._Antiqua_(strain_Angola)... at 99.49%
+6	394aa, >nhaA|A4TQF7|Yersinia_pestis_(strain_Pestoides_F)... at 99.75%
+7	394aa, >nhaA|Q1C0J7|Yersinia_pestis_bv._Antiqua_(strain_Antiqua)... at 99.75%
+8	394aa, >nhaA|Q7CG77|Yersinia_pestis... at 99.75%
+9	394aa, >nhaA|Q1CMV5|Yersinia_pestis_bv._Antiqua_(strain_Nepal516)... at 99.75%
+>Cluster 330
+0	394aa, >nhaA|B0BTX5|Actinobacillus_pleuropneumoniae_serotype_3_(strain_JL03)... *
+1	394aa, >nhaA|A3N3N9|Actinobacillus_pleuropneumoniae_serotype_5b_(strain_L20)... at 97.97%
+2	394aa, >nhaA|B3H317|Actinobacillus_pleuropneumoniae_serotype_7_(strain_AP76)... at 99.75%
+>Cluster 331
+0	394aa, >nhaA|A8I126|Azorhizobium_caulinodans_(strain_ATCC_43989_/_DSM_5975_/_JCM_20966_/_LMG_6465_/_NBRC_14845_/_NCIMB_13405_/_ORS_571)... *
+>Cluster 332
+0	394aa, >nhaA|Q7VN39|Haemophilus_ducreyi_(strain_35000HP_/_ATCC_700724)... *
+>Cluster 333
+0	394aa, >nhaA|Q07YY4|Shewanella_frigidimarina_(strain_NCIMB_400)... *
+>Cluster 334
+0	393aa, >nhaA|Q21VA4|Albidiferax_ferrireducens_(strain_ATCC_BAA-621_/_DSM_15236_/_T118)... *
+>Cluster 335
+0	393aa, >nhaA|Q2KCN1|Rhizobium_etli_(strain_ATCC_51251_/_DSM_11541_/_JCM_21823_/_NBRC_15573_/_CFN_42)... *
+>Cluster 336
+0	392aa, >nhaA|B4F2T1|Proteus_mirabilis_(strain_HI4320)... *
+>Cluster 337
+0	392aa, >nhaA|A6Q6G8|Sulfurovum_sp._(strain_NBC37-1)... *
+>Cluster 338
+0	392aa, >nhaA|C5B7L9|Edwardsiella_ictaluri_(strain_93-146)... *
+>Cluster 339
+0	391aa, >nhaA|A3QBR5|Shewanella_loihica_(strain_ATCC_BAA-1088_/_PV-4)... *
+>Cluster 340
+0	391aa, >nhaA|A4W6D7|Enterobacter_sp._(strain_638)... *
+>Cluster 341
+0	383aa, >nhaA|Q56725|Vibrio_parahaemolyticus_serotype_O3:K6_(strain_RIMD_2210633)... at 94.78%
+1	383aa, >nhaA|Q56580|Vibrio_alginolyticus... at 95.30%
+2	391aa, >nhaA|A7MYD3|Vibrio_campbellii_(strain_ATCC_BAA-1116)... *
+>Cluster 342
+0	391aa, >nhaA|A8H1B5|Shewanella_pealeana_(strain_ATCC_700345_/_ANG-SQ1)... *
+>Cluster 343
+0	391aa, >nhaA|A1S3W9|Shewanella_amazonensis_(strain_ATCC_BAA-1098_/_SB2B)... *
+>Cluster 344
+0	389aa, >nhaA|A3D1U4|Shewanella_baltica_(strain_OS155_/_ATCC_BAA-1091)... at 90.23%
+1	389aa, >nhaA|Q0HSH9|Shewanella_sp._(strain_MR-7)... at 91.77%
+2	389aa, >nhaA|A0KZP4|Shewanella_sp._(strain_ANA-3)... at 92.29%
+3	389aa, >nhaA|A6WKP5|Shewanella_baltica_(strain_OS185)... at 90.49%
+4	389aa, >nhaA|Q0HG86|Shewanella_sp._(strain_MR-4)... at 91.52%
+5	389aa, >nhaA|A1RMD9|Shewanella_sp._(strain_W3-18-1)... at 100.00%
+6	389aa, >nhaA|B8EBR4|Shewanella_baltica_(strain_OS223)... at 90.49%
+7	389aa, >nhaA|Q8EH93|Shewanella_oneidensis_(strain_ATCC_700550_/_JCM_31522_/_CIP_106686_/_LMG_19005_/_NCIMB_14063_/_MR-1)... at 91.77%
+8	391aa, >nhaA|A4Y4J2|Shewanella_putrefaciens_(strain_CN-32_/_ATCC_BAA-453)... *
+9	389aa, >nhaA|A9L5M4|Shewanella_baltica_(strain_OS195)... at 90.23%
+>Cluster 345
+0	391aa, >nhaA|B0KUA6|Pseudomonas_putida_(strain_GB-1)... *
+>Cluster 346
+0	390aa, >nhaA|A7MIL1|Cronobacter_sakazakii_(strain_ATCC_BAA-894)... *
+>Cluster 347
+0	390aa, >nhaA|Q4FLX6|Pelagibacter_ubique_(strain_HTCC1062)... *
+>Cluster 348
+0	389aa, >nhaA|Q7MLJ3|Vibrio_vulnificus_(strain_YJ016)... *
+>Cluster 349
+0	389aa, >nhaA|Q24V86|Desulfitobacterium_hafniense_(strain_Y51)... *
+1	389aa, >nhaA|B8FPI3|Desulfitobacterium_hafniense_(strain_DSM_10664_/_DCB-2)... at 100.00%
+>Cluster 350
+0	389aa, >nhaA|A6VQU5|Actinobacillus_succinogenes_(strain_ATCC_55618_/_DSM_22257_/_CCUG_43843_/_130Z)... *
+>Cluster 351
+0	389aa, >nhaA|Q47I87|Dechloromonas_aromatica_(strain_RCB)... *
+>Cluster 352
+0	388aa, >nhaA|P13738|Escherichia_coli_(strain_K12)... *
+1	388aa, >nhaA|Q8FLC1|Escherichia_coli_O6:H1_(strain_CFT073_/_ATCC_700928_/_UPEC)... at 98.45%
+2	388aa, >nhaA|Q8ZRZ3|Salmonella_typhimurium_(strain_LT2_/_SGSC1412_/_ATCC_700720)... at 92.27%
+3	388aa, >nhaA|Q5PDL4|Salmonella_paratyphi_A_(strain_ATCC_9150_/_SARB42)... at 92.27%
+4	388aa, >nhaA|Q1RGI2|Escherichia_coli_(strain_UTI89_/_UPEC)... at 98.45%
+5	388aa, >nhaA|Q83SR3|Shigella_flexneri... at 99.48%
+6	388aa, >nhaA|Q8XA63|Escherichia_coli_O157:H7... at 99.23%
+7	388aa, >nhaA|A9MR50|Salmonella_arizonae_(strain_ATCC_BAA-731_/_CDC346-86_/_RSK2980)... at 90.46%
+8	388aa, >nhaA|Q0TLW9|Escherichia_coli_O6:K15:H31_(strain_536_/_UPEC)... at 98.71%
+9	388aa, >nhaA|Q326K4|Shigella_boydii_serotype_4_(strain_Sb227)... at 99.23%
+10	388aa, >nhaA|A7ZHA6|Escherichia_coli_O139:H28_(strain_E24377A_/_ETEC)... at 99.48%
+11	388aa, >nhaA|A7ZVW6|Escherichia_coli_O9:H4_(strain_HS)... at 99.48%
+12	388aa, >nhaA|A8ALU0|Citrobacter_koseri_(strain_ATCC_BAA-895_/_CDC_4225-83_/_SGSC4696)... at 93.30%
+13	388aa, >nhaA|A9MYF8|Salmonella_paratyphi_B_(strain_ATCC_BAA-1250_/_SPB7)... at 92.27%
+14	388aa, >nhaA|Q57TM1|Salmonella_choleraesuis_(strain_SC-B67)... at 92.27%
+15	388aa, >nhaA|Q8Z9N5|Salmonella_typhi... at 92.27%
+16	388aa, >nhaA|Q0T8H4|Shigella_flexneri_serotype_5b_(strain_8401)... at 99.23%
+17	388aa, >nhaA|Q32KA0|Shigella_dysenteriae_serotype_1_(strain_Sd197)... at 98.97%
+18	388aa, >nhaA|Q3Z5Z4|Shigella_sonnei_(strain_Ss046)... at 99.23%
+19	388aa, >nhaA|A1A771|Escherichia_coli_O1:K1_/_APEC... at 98.45%
+>Cluster 353
+0	388aa, >nhaA|Q7N8X6|Photorhabdus_laumondii_subsp._laumondii_(strain_DSM_15139_/_CIP_105565_/_TT01)... *
+>Cluster 354
+0	388aa, >nhaA|Q5NRB1|Zymomonas_mobilis_subsp._mobilis_(strain_ATCC_31821_/_ZM4_/_CP4)... *
+>Cluster 355
+0	388aa, >nhaA|A6Q0Z0|Nitratiruptor_sp._(strain_SB155-2)... *
+>Cluster 356
+0	388aa, >nhaA|A8G9L0|Serratia_proteamaculans_(strain_568)... *
+>Cluster 357
+0	387aa, >nhaA|Q11TX2|Cytophaga_hutchinsonii_(strain_ATCC_33406_/_DSM_1761_/_CIP_103989_/_NBRC_15051_/_NCIMB_9469_/_D465)... *
+>Cluster 358
+0	386aa, >nhaA|Q65RK2|Mannheimia_succiniciproducens_(strain_KCTC_0769BP_/_MBEL55E)... *
+>Cluster 359
+0	386aa, >nhaA|B2VH05|Erwinia_tasmaniensis_(strain_DSM_17950_/_CFBP_7177_/_CIP_109463_/_NCPPB_4357_/_Et1/99)... *
+>Cluster 360
+0	386aa, >nhaA|A5G6V8|Geotalea_uraniireducens_(strain_Rf4)... *
+>Cluster 361
+0	385aa, >nhaA|Q6LUL9|Photobacterium_profundum_(strain_SS9)... *
+>Cluster 362
+0	385aa, >nhaA|Q83N58|Tropheryma_whipplei_(strain_TW08/27)... *
+1	385aa, >nhaA|Q83MP1|Tropheryma_whipplei_(strain_Twist)... at 99.74%
+>Cluster 363
+0	384aa, >nhaA|Q5WU67|Legionella_pneumophila_(strain_Lens)... *
+1	382aa, >nhaA|Q5X2E5|Legionella_pneumophila_(strain_Paris)... at 96.60%
+2	384aa, >nhaA|A5IF79|Legionella_pneumophila_(strain_Corby)... at 98.96%
+>Cluster 364
+0	384aa, >nhaA|A6H0G8|Flavobacterium_psychrophilum_(strain_ATCC_49511_/_DSM_21280_/_CIP_103535_/_JIP02/86)... *
+>Cluster 365
+0	383aa, >nhaA|Q2W4H6|Paramagnetospirillum_magneticum_(strain_ATCC_700264_/_AMB-1)... *
+>Cluster 366
+0	383aa, >nhaA|Q14FP4|Francisella_tularensis_subsp._tularensis_(strain_FSC_198)... *
+1	383aa, >nhaA|Q0BP56|Francisella_tularensis_subsp._holarctica_(strain_OSU18)... at 99.74%
+2	383aa, >nhaA|Q2A5W5|Francisella_tularensis_subsp._holarctica_(strain_LVS)... at 99.74%
+3	383aa, >nhaA|A0Q8N8|Francisella_tularensis_subsp._novicida_(strain_ATCC_15482_/_CCUG_33449_/_U112)... at 99.74%
+4	383aa, >nhaA|B2SEL7|Francisella_tularensis_subsp._mediasiatica_(strain_FSC147)... at 99.74%
+5	383aa, >nhaA|A4IVT5|Francisella_tularensis_subsp._tularensis_(strain_WY96-3418)... at 99.74%
+6	383aa, >nhaA|A7N9B9|Francisella_tularensis_subsp._holarctica_(strain_FTNF002-00_/_FTA)... at 99.74%
+7	383aa, >nhaA|Q5NE91|Francisella_tularensis_subsp._tularensis_(strain_SCHU_S4_/_Schu_4)... at 100.00%
+>Cluster 367
+0	383aa, >nhaA|Q0BSV4|Granulibacter_bethesdensis_(strain_ATCC_BAA-1260_/_CGDNIH1)... *
+>Cluster 368
+0	382aa, >nhaA|O85187|Vibrio_cholerae_serotype_O1_(strain_ATCC_39315_/_El_Tor_Inaba_N16961)... *
+1	382aa, >nhaA|C3LMV3|Vibrio_cholerae_serotype_O1_(strain_M66-2)... at 100.00%
+2	382aa, >nhaA|A5F7R1|Vibrio_cholerae_serotype_O1_(strain_ATCC_39541_/_Classical_Ogawa_395_/_O395)... at 100.00%
+>Cluster 369
+0	382aa, >nhaA|Q74AP9|Geobacter_sulfurreducens_(strain_ATCC_51573_/_DSM_12127_/_PCA)... *
+>Cluster 370
+0	382aa, >nhaA|Q39WP5|Geobacter_metallireducens_(strain_ATCC_53774_/_DSM_7210_/_GS-15)... *
+>Cluster 371
+0	382aa, >nhaA|Q5E6G4|Aliivibrio_fischeri_(strain_ATCC_700601_/_ES114)... *
+1	382aa, >nhaA|B5FCI6|Aliivibrio_fischeri_(strain_MJ11)... at 100.00%
+2	382aa, >nhaA|B6EHQ0|Aliivibrio_salmonicida_(strain_LFI1238)... at 95.29%
+>Cluster 372
+0	379aa, >nhaA|Q9CKD8|Pasteurella_multocida_(strain_Pm70)... *
+>Cluster 373
+0	376aa, >nhaA|A5V7M2|Rhizorhabdus_wittichii_(strain_DSM_6014_/_CCUG_31198_/_JCM_15750_/_NBRC_105917_/_EY_4224_/_RW1)... *
+>Cluster 374
+0	272aa, >betL|G9IDB4|Vibrio_cholerae... *
+>Cluster 375
+0	268aa, >betL|A0A564SQV1|[Ruminococcus]_torques... *
+>Cluster 376
+0	244aa, >betL|A0A1B8P350|Halomonas_elongata... *
+>Cluster 377
+0	222aa, >betL|A0A150HIK2|Microbacterium_laevaniformans... *
+>Cluster 378
+0	218aa, >betL|A0A140D6D7|gamma_proteobacterium_NT2-2... *
+>Cluster 379
+0	214aa, >betL|A0A1B8P5N0|Halomonas_elongata... *
+>Cluster 380
+0	204aa, >betL|A0A1B8P5N6|Halomonas_elongata... *
+>Cluster 381
+0	193aa, >ectA|Q5YW78|Nocardia_farcinica_(strain_IFM_10152)... *
+>Cluster 382
+0	192aa, >ectA|O52249|Halomonas_elongata_(strain_ATCC_33173_/_DSM_2581_/_NBRC_15536_/_NCIMB_2198_/_1H9)... *
+>Cluster 383
+0	192aa, >ectA|Q9ZEU8|Chromohalobacter_israelensis_(strain_ATCC_BAA-138_/_DSM_3043_/_CIP_106854_/_NCIMB_13768_/_1H11)... *
+>Cluster 384
+0	189aa, >ectA|Q9KED3|Halalkalibacterium_halodurans_(strain_ATCC_BAA-125_/_DSM_18197_/_FERM_7344_/_JCM_9153_/_C-125)... *
+>Cluster 385
+0	186aa, >ectA|Q7W980|Bordetella_parapertussis_(strain_12822_/_ATCC_BAA-587_/_NCTC_13253)... *
+1	186aa, >ectA|Q7WHI7|Bordetella_bronchiseptica_(strain_ATCC_BAA-588_/_NCTC_13252_/_RB50)... at 98.92%
+>Cluster 386
+0	181aa, >ectA|Q87NZ6|Vibrio_parahaemolyticus_serotype_O3:K6_(strain_RIMD_2210633)... *
+>Cluster 387
+0	180aa, >ectA|Q9AP35|Sporosarcina_pasteurii... *
+>Cluster 388
+0	179aa, >ectA|Q8ESU9|Oceanobacillus_iheyensis_(strain_DSM_14371_/_CIP_107618_/_JCM_11309_/_KCTC_3954_/_HTE831)... *
+>Cluster 389
+0	179aa, >ectA|Q829L3|Streptomyces_avermitilis_(strain_ATCC_31267_/_DSM_46492_/_JCM_5070_/_NBRC_14893_/_NCIMB_12804_/_NRRL_8165_/_MA-4680)... *
+>Cluster 390
+0	178aa, >ectA|Q5WL79|Shouchella_clausii_(strain_KSM-K16)... *
+>Cluster 391
+0	178aa, >betL|C0LXG3|Listeria_innocua... *
+1	178aa, >betL|C0LXD5|Listeria_innocua... at 94.38%
+>Cluster 392
+0	176aa, >ectA|Q6QUZ0|Streptomyces_anulatus... *
+>Cluster 393
+0	173aa, >ectA|Q7M9K3|Wolinella_succinogenes_(strain_ATCC_29543_/_DSM_1740_/_CCUG_13145_/_JCM_31913_/_LMG_7466_/_NCTC_11488_/_FDC_602W)... *
+>Cluster 394
+0	173aa, >ectA|Q9KLC1|Vibrio_cholerae_serotype_O1_(strain_ATCC_39315_/_El_Tor_Inaba_N16961)... *
+>Cluster 395
+0	172aa, >ectA|Q4JQJ5|Methylotuvimicrobium_alcaliphilum_(strain_DSM_19304_/_NCIMB_14124_/_VKM_B-2133_/_20Z)... *
+>Cluster 396
+0	172aa, >ectA|O06059|Marinococcus_halophilus... *
+>Cluster 397
+0	170aa, >ectA|Q93RW2|Streptomyces_coelicolor_(strain_ATCC_BAA-471_/_A3(2)_/_M145)... *
+>Cluster 398
+0	169aa, >betL|A0A1B8P1W3|Halomonas_elongata... *
+>Cluster 399
+0	168aa, >nhaA|A8GYC5|Rickettsia_bellii_(strain_OSU_85-389)... *
+>Cluster 400
+0	165aa, >betL|A0A0P1EX45|Thalassobacter_stenotrophicus... *
+>Cluster 401
+0	159aa, >ectA|Q6PR33|Virgibacillus_pantothenticus... *
+>Cluster 402
+0	138aa, >ectC|Q9KLC3|Vibrio_cholerae_serotype_O1_(strain_ATCC_39315_/_El_Tor_Inaba_N16961)... *
+1	138aa, >ectC|C3LW87|Vibrio_cholerae_serotype_O1_(strain_M66-2)... at 100.00%
+2	138aa, >ectC|A5F0H9|Vibrio_cholerae_serotype_O1_(strain_ATCC_39541_/_Classical_Ogawa_395_/_O395)... at 100.00%
+>Cluster 403
+0	138aa, >betL|A0A1X6ZC76|Ruegeria_meonggei... *
+>Cluster 404
+0	137aa, >ectC|O52251|Halomonas_elongata_(strain_ATCC_33173_/_DSM_2581_/_NBRC_15536_/_NCIMB_2198_/_1H9)... *
+>Cluster 405
+0	137aa, >ectC|Q1GNW6|Sphingopyxis_alaskensis_(strain_DSM_13593_/_LMG_18877_/_RB2256)... *
+>Cluster 406
+0	135aa, >ectC|A4F710|Saccharopolyspora_erythraea_(strain_ATCC_11635_/_DSM_40517_/_JCM_4748_/_NBRC_13426_/_NCIMB_8594_/_NRRL_2338)... *
+>Cluster 407
+0	135aa, >ectC|Q0C1P4|Hyphomonas_neptunium_(strain_ATCC_15444)... *
+>Cluster 408
+0	134aa, >ectC|Q9AP33|Sporosarcina_pasteurii... *
+>Cluster 409
+0	134aa, >ectC|Q5WL77|Shouchella_clausii_(strain_KSM-K16)... *
+>Cluster 410
+0	132aa, >ectC|Q6QUY8|Streptomyces_anulatus... at 94.70%
+1	134aa, >ectC|Q829L5|Streptomyces_avermitilis_(strain_ATCC_31267_/_DSM_46492_/_JCM_5070_/_NBRC_14893_/_NCIMB_12804_/_NRRL_8165_/_MA-4680)... *
+2	132aa, >ectC|B1W1R5|Streptomyces_griseus_subsp._griseus_(strain_JCM_4626_/_CBS_651.72_/_NBRC_13350_/_KCC_S-0626_/_ISP_5235)... at 93.94%
+>Cluster 411
+0	134aa, >ectC|Q47T77|Thermobifida_fusca_(strain_YX)... *
+>Cluster 412
+0	131aa, >ectC|Q7WHI9|Bordetella_bronchiseptica_(strain_ATCC_BAA-588_/_NCTC_13252_/_RB50)... at 92.37%
+1	133aa, >ectC|A9IJZ8|Bordetella_petrii_(strain_ATCC_BAA-461_/_DSM_12804_/_CCUG_43448_/_CIP_107267_/_Se-1111R)... *
+2	131aa, >ectC|Q7W978|Bordetella_parapertussis_(strain_12822_/_ATCC_BAA-587_/_NCTC_13253)... at 92.37%
+3	132aa, >ectC|Q2KY19|Bordetella_avium_(strain_197N)... at 93.94%
+>Cluster 413
+0	133aa, >ectC|Q3JCB0|Nitrosococcus_oceani_(strain_ATCC_19707_/_BCRC_17464_/_JCM_30415_/_NCIMB_11848_/_C-107)... *
+>Cluster 414
+0	132aa, >ectC|C1A1L0|Rhodococcus_erythropolis_(strain_PR4_/_NBRC_100887)... *
+1	132aa, >ectC|Q0SH55|Rhodococcus_jostii_(strain_RHA1)... at 93.18%
+2	132aa, >ectC|C1AVJ6|Rhodococcus_opacus_(strain_B4)... at 91.67%
+>Cluster 415
+0	132aa, >ectC|Q2SLV8|Hahella_chejuensis_(strain_KCTC_2396)... *
+>Cluster 416
+0	132aa, >ectC|C5BQN7|Teredinibacter_turnerae_(strain_ATCC_39867_/_T7901)... *
+>Cluster 417
+0	132aa, >ectC|Q0A9E8|Alkalilimnicola_ehrlichii_(strain_ATCC_BAA-1101_/_DSM_17681_/_MLHE-1)... *
+>Cluster 418
+0	132aa, >ectC|Q21LH6|Saccharophagus_degradans_(strain_2-40_/_ATCC_43961_/_DSM_17024)... *
+>Cluster 419
+0	132aa, >ectC|Q93RW0|Streptomyces_coelicolor_(strain_ATCC_BAA-471_/_A3(2)_/_M145)... *
+>Cluster 420
+0	132aa, >nhaA|Q1RGL5|Rickettsia_bellii_(strain_RML369-C)... *
+>Cluster 421
+0	131aa, >ectC|Q7MS24|Wolinella_succinogenes_(strain_ATCC_29543_/_DSM_1740_/_CCUG_13145_/_JCM_31913_/_LMG_7466_/_NCTC_11488_/_FDC_602W)... *
+>Cluster 422
+0	131aa, >ectC|Q5YW76|Nocardia_farcinica_(strain_IFM_10152)... *
+>Cluster 423
+0	130aa, >ectC|A1TFU3|Mycolicibacterium_vanbaalenii_(strain_DSM_7251_/_JCM_13017_/_BCRC_16820_/_KCTC_9966_/_NRRL_B-24157_/_PYR-1)... *
+1	130aa, >ectC|A4TEW9|Mycolicibacterium_gilvum_(strain_PYR-GCK)... at 90.77%
+>Cluster 424
+0	130aa, >ectC|B8F9C9|Desulfatibacillum_aliphaticivorans... *
+>Cluster 425
+0	130aa, >ectC|Q9ZEU6|Chromohalobacter_israelensis_(strain_ATCC_BAA-138_/_DSM_3043_/_CIP_106854_/_NCIMB_13768_/_1H11)... *
+>Cluster 426
+0	130aa, >ectC|B4R981|Phenylobacterium_zucineum_(strain_HLK1)... *
+>Cluster 427
+0	130aa, >ectC|B1MAS5|Mycobacteroides_abscessus_(strain_ATCC_19977_/_DSM_44196_/_CCUG_20993_/_CIP_104536_/_JCM_13569_/_NCTC_13031_/_TMC_1543_/_L948)... *
+>Cluster 428
+0	129aa, >ectC|O06061|Marinococcus_halophilus... *
+>Cluster 429
+0	129aa, >ectC|Q9KED5|Halalkalibacterium_halodurans_(strain_ATCC_BAA-125_/_DSM_18197_/_FERM_7344_/_JCM_9153_/_C-125)... *
+>Cluster 430
+0	129aa, >ectC|A1UKU2|Mycobacterium_sp._(strain_KMS)... *
+1	129aa, >ectC|Q1B487|Mycobacterium_sp._(strain_MCS)... at 100.00%
+>Cluster 431
+0	129aa, >ectC|A6VUG0|Marinomonas_sp._(strain_MWYL1)... *
+>Cluster 432
+0	129aa, >ectC|A8ZWG2|Desulfosudis_oleivorans_(strain_DSM_6200_/_JCM_39069_/_Hxd3)... *
+>Cluster 433
+0	128aa, >ectC|Q6PR31|Virgibacillus_pantothenticus... *
+>Cluster 434
+0	128aa, >ectC|Q87NZ8|Vibrio_parahaemolyticus_serotype_O3:K6_(strain_RIMD_2210633)... *
+1	128aa, >ectC|A7MVY7|Vibrio_campbellii_(strain_ATCC_BAA-1116)... at 98.44%
+2	128aa, >ectC|B7VQ39|Vibrio_atlanticus_(strain_LGP32)... at 95.31%
+>Cluster 435
+0	128aa, >ectC|Q89TD1|Bradyrhizobium_diazoefficiens_(strain_JCM_10833_/_BCRC_13528_/_IAM_13628_/_NBRC_14792_/_USDA_110)... *
+>Cluster 436
+0	128aa, >ectC|Q8ESU7|Oceanobacillus_iheyensis_(strain_DSM_14371_/_CIP_107618_/_JCM_11309_/_KCTC_3954_/_HTE831)... *
+>Cluster 437
+0	128aa, >ectC|Q5DYF2|Aliivibrio_fischeri_(strain_ATCC_700601_/_ES114)... *
+1	128aa, >ectC|B5EVR2|Aliivibrio_fischeri_(strain_MJ11)... at 98.44%
+>Cluster 438
+0	122aa, >betL|A0A0A1MAI1|Oceanobacillus_oncorhynchi... *
+>Cluster 439
+0	68aa, >nhaA|A8GQA2|Rickettsia_akari_(strain_Hartford)... *
